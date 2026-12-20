@@ -48,14 +48,15 @@ are wired up. A banner makes clear when sample data is showing.
    #   SPOTIFY_CLIENT_SECRET=...
    npm run auth
    ```
-   Authorize in the browser, then copy the refresh token it prints.
+   Authorize in the browser. The refresh token is written to `.refresh_token`
+   (gitignored) rather than printed.
 
 3. Add three repository secrets (Settings > Secrets and variables > Actions, or
    the commands below):
    ```bash
    gh secret set SPOTIFY_CLIENT_ID
    gh secret set SPOTIFY_CLIENT_SECRET
-   gh secret set SPOTIFY_REFRESH_TOKEN
+   gh secret set SPOTIFY_REFRESH_TOKEN < .refresh_token
    ```
 
 4. Enable GitHub Pages: Settings > Pages > Build and deployment > Source:
