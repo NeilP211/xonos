@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-21T14:14:48.170Z",
+  "updated_at": "2026-12-21T22:22:24.531Z",
   "plays": [
-    {
-      "played_at": "2026-07-21T21:40:04.745Z",
-      "name": "truth yandere^^ - super slowed",
-      "artists": [
-        "akkiemi"
-      ],
-      "album": "truth yandere^^",
-      "image": "https://i.scdn.co/image/ab67616d0000b27332029e594c3eb19f2b730724",
-      "uri": "spotify:track:6YWn1w1lu72zgNg8TdIbGw",
-      "duration_ms": 106778
-    },
     {
       "played_at": "2026-07-21T21:49:17.754Z",
       "name": "IN THE H3ART #HARDSTYLE - slowed",
@@ -22694,6 +22683,17 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273a16abf0dad97fd3f1ef06ebc",
       "uri": "spotify:track:72qSU1mTkBpwokctNf6KNv",
       "duration_ms": 318169
+    },
+    {
+      "played_at": "2026-12-20T01:27:27.197Z",
+      "name": "в коже",
+      "artists": [
+        "DJ ZUP RAlii"
+      ],
+      "album": "в коже",
+      "image": "https://i.scdn.co/image/ab67616d0000b273637f6aabb8eed0c948064f32",
+      "uri": "spotify:track:7A6wPMHkFdxQTq1Ro6R7pr",
+      "duration_ms": 109793
     }
   ]
 }
