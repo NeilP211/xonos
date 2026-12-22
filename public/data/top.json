@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:22:24.450Z",
+  "generated_at": "2026-12-22T13:29:27.527Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -211,18 +211,6 @@
         },
         {
           "rank": 17,
-          "name": "Taswell",
-          "artists": [
-            "C418"
-          ],
-          "album": "Minecraft - Volume Beta",
-          "image": "https://i.scdn.co/image/ab67616d0000b273c918a500a7d16e0cc57bc068",
-          "uri": "spotify:track:5nvrEMlT3kq34aTj8Bk4pk",
-          "url": "https://open.spotify.com/track/5nvrEMlT3kq34aTj8Bk4pk",
-          "duration_ms": 515500
-        },
-        {
-          "rank": 18,
           "name": "Never Forget You",
           "artists": [
             "Zara Larsson",
@@ -235,7 +223,7 @@
           "duration_ms": 212574
         },
         {
-          "rank": 19,
+          "rank": 18,
           "name": "Thoughts While Incarcerated",
           "artists": [
             "Glokk40Spaz"
@@ -247,7 +235,7 @@
           "duration_ms": 221387
         },
         {
-          "rank": 20,
+          "rank": 19,
           "name": "Copy My Flow",
           "artists": [
             "Glokk40Spaz"
@@ -259,7 +247,7 @@
           "duration_ms": 78393
         },
         {
-          "rank": 21,
+          "rank": 20,
           "name": "بسبوس عاشق بسة",
           "artists": [
             "المايسترو محمد الشيخ"
@@ -271,7 +259,7 @@
           "duration_ms": 212324
         },
         {
-          "rank": 22,
+          "rank": 21,
           "name": "Show Them All",
           "artists": [
             "La Capella"
@@ -281,6 +269,19 @@
           "uri": "spotify:track:42EZUjk5ACBXVkswMCOTy3",
           "url": "https://open.spotify.com/track/42EZUjk5ACBXVkswMCOTy3",
           "duration_ms": 170991
+        },
+        {
+          "rank": 22,
+          "name": "shoulder bop",
+          "artists": [
+            "dolo b z",
+            "fckkay"
+          ],
+          "album": "shoulder bop",
+          "image": "https://i.scdn.co/image/ab67616d0000b2734f381c6f49014077ae06bbde",
+          "uri": "spotify:track:5mBwmQZNvctjxgcpwxNrcg",
+          "url": "https://open.spotify.com/track/5mBwmQZNvctjxgcpwxNrcg",
+          "duration_ms": 114821
         },
         {
           "rank": 23,
@@ -296,6 +297,18 @@
         },
         {
           "rank": 24,
+          "name": "Taswell",
+          "artists": [
+            "C418"
+          ],
+          "album": "Minecraft - Volume Beta",
+          "image": "https://i.scdn.co/image/ab67616d0000b273c918a500a7d16e0cc57bc068",
+          "uri": "spotify:track:5nvrEMlT3kq34aTj8Bk4pk",
+          "url": "https://open.spotify.com/track/5nvrEMlT3kq34aTj8Bk4pk",
+          "duration_ms": 515500
+        },
+        {
+          "rank": 25,
           "name": "I Dont Like You",
           "artists": [
             "Deproved"
@@ -307,7 +320,7 @@
           "duration_ms": 109923
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "Cruel World",
           "artists": [
             "Lana Del Rey"
@@ -319,7 +332,7 @@
           "duration_ms": 399083
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "White Mustang",
           "artists": [
             "Lana Del Rey"
@@ -331,7 +344,7 @@
           "duration_ms": 164710
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "Warmth",
           "artists": [
             "C418"
@@ -343,7 +356,7 @@
           "duration_ms": 239379
         },
         {
-          "rank": 28,
+          "rank": 29,
           "name": "You Know You Like It",
           "artists": [
             "DJ Snake",
@@ -356,7 +369,7 @@
           "duration_ms": 247266
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "Florida Kilos",
           "artists": [
             "Lana Del Rey"
@@ -368,7 +381,7 @@
           "duration_ms": 256040
         },
         {
-          "rank": 30,
+          "rank": 31,
           "name": "Million Dollar Man",
           "artists": [
             "Lana Del Rey"
@@ -380,7 +393,7 @@
           "duration_ms": 230120
         },
         {
-          "rank": 31,
+          "rank": 32,
           "name": "worry - ultra slowed",
           "artists": [
             "LONOWN",
@@ -393,7 +406,7 @@
           "duration_ms": 255591
         },
         {
-          "rank": 32,
+          "rank": 33,
           "name": "Thinking About You (feat. Ayah Marar)",
           "artists": [
             "Calvin Harris",
@@ -406,7 +419,7 @@
           "duration_ms": 247933
         },
         {
-          "rank": 33,
+          "rank": 34,
           "name": "Dead Swamp",
           "artists": [
             "Sandbox Interactive",
@@ -419,7 +432,7 @@
           "duration_ms": 116569
         },
         {
-          "rank": 34,
+          "rank": 35,
           "name": "Yung Nigga Shit",
           "artists": [
             "2wo2imes",
@@ -432,7 +445,7 @@
           "duration_ms": 135510
         },
         {
-          "rank": 35,
+          "rank": 36,
           "name": "Zelda / Playtime",
           "artists": [
             "Sleezy Bands",
@@ -446,7 +459,7 @@
           "duration_ms": 225140
         },
         {
-          "rank": 36,
+          "rank": 37,
           "name": "Transgender",
           "artists": [
             "Crystal Castles"
@@ -458,7 +471,7 @@
           "duration_ms": 184760
         },
         {
-          "rank": 37,
+          "rank": 38,
           "name": "trey pound",
           "artists": [
             "xaviersobased"
@@ -470,7 +483,7 @@
           "duration_ms": 69000
         },
         {
-          "rank": 38,
+          "rank": 39,
           "name": "Yooo",
           "artists": [
             "Nettspend"
@@ -482,7 +495,7 @@
           "duration_ms": 77135
         },
         {
-          "rank": 39,
+          "rank": 40,
           "name": "Diet Mountain Dew",
           "artists": [
             "Lana Del Rey"
@@ -494,7 +507,7 @@
           "duration_ms": 222920
         },
         {
-          "rank": 40,
+          "rank": 41,
           "name": "Dreams pt. II",
           "artists": [
             "Lost Sky",
@@ -507,7 +520,7 @@
           "duration_ms": 215196
         },
         {
-          "rank": 41,
+          "rank": 42,
           "name": "Im Inna Band",
           "artists": [
             "Glokk40Spaz"
@@ -519,7 +532,7 @@
           "duration_ms": 194951
         },
         {
-          "rank": 42,
+          "rank": 43,
           "name": "Dark Horse",
           "artists": [
             "Katy Perry",
@@ -532,7 +545,7 @@
           "duration_ms": 215672
         },
         {
-          "rank": 43,
+          "rank": 44,
           "name": "satanic",
           "artists": [
             "xaviersobased"
@@ -544,7 +557,7 @@
           "duration_ms": 68623
         },
         {
-          "rank": 44,
+          "rank": 45,
           "name": "Demons",
           "artists": [
             "Imagine Dragons"
@@ -556,7 +569,7 @@
           "duration_ms": 177506
         },
         {
-          "rank": 45,
+          "rank": 46,
           "name": "BABYDOLL",
           "artists": [
             "Ari Abdul"
@@ -568,7 +581,7 @@
           "duration_ms": 196235
         },
         {
-          "rank": 46,
+          "rank": 47,
           "name": "Kerosene",
           "artists": [
             "Crystal Castles"
@@ -580,7 +593,7 @@
           "duration_ms": 192000
         },
         {
-          "rank": 47,
+          "rank": 48,
           "name": "Nothing Here But Goodbye - Radio Edit",
           "artists": [
             "Radion6",
@@ -593,7 +606,7 @@
           "duration_ms": 211022
         },
         {
-          "rank": 48,
+          "rank": 49,
           "name": "No Time",
           "artists": [
             "Tevvez"
@@ -603,18 +616,6 @@
           "uri": "spotify:track:6Tuf7adcI5jSp30ebtT65W",
           "url": "https://open.spotify.com/track/6Tuf7adcI5jSp30ebtT65W",
           "duration_ms": 111412
-        },
-        {
-          "rank": 49,
-          "name": "в коже",
-          "artists": [
-            "DJ ZUP RAlii"
-          ],
-          "album": "в коже",
-          "image": "https://i.scdn.co/image/ab67616d0000b273637f6aabb8eed0c948064f32",
-          "uri": "spotify:track:7A6wPMHkFdxQTq1Ro6R7pr",
-          "url": "https://open.spotify.com/track/7A6wPMHkFdxQTq1Ro6R7pr",
-          "duration_ms": 109793
         },
         {
           "rank": 50,
@@ -680,14 +681,6 @@
         },
         {
           "rank": 7,
-          "name": "DJ ZUP RAlii",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb50f587d1c991bbaa36c4db23",
-          "genres": [],
-          "uri": "spotify:artist:6ZzWQv9hIaPGiODRE0cMEB",
-          "url": "https://open.spotify.com/artist/6ZzWQv9hIaPGiODRE0cMEB"
-        },
-        {
-          "rank": 8,
           "name": "Tevvez",
           "image": "https://i.scdn.co/image/ab6761610000e5eb203b3c4b6017146c6ceae2c3",
           "genres": [],
@@ -695,7 +688,7 @@
           "url": "https://open.spotify.com/artist/3ZaPFQ05J5qSM5I3Smbp44"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "name": "Crystal Castles",
           "image": "https://i.scdn.co/image/5419a05563a9ba8cb16fe207199c298f621eef85",
           "genres": [],
@@ -703,7 +696,7 @@
           "url": "https://open.spotify.com/artist/7K3zpFXBvPcvzhj7zlGJdO"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "name": "Radion6",
           "image": "https://i.scdn.co/image/ab6761610000e5eb66db1552de55bb7aba41569b",
           "genres": [],
@@ -711,7 +704,7 @@
           "url": "https://open.spotify.com/artist/2AyyZ8mU5Kmsz2ibu2FP8h"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "name": "2wo2imes",
           "image": "https://i.scdn.co/image/ab6761610000e5eb20a11b8d0623a9feb0d939d8",
           "genres": [],
@@ -719,12 +712,20 @@
           "url": "https://open.spotify.com/artist/4o8uzbQaWtcDX3hbgulrPe"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "name": "ilyhiryu",
           "image": "https://i.scdn.co/image/ab6761610000e5eb488eb0fa62340a67003ebfc7",
           "genres": [],
           "uri": "spotify:artist:6v0qM3UbgdKlzIMRow87s2",
           "url": "https://open.spotify.com/artist/6v0qM3UbgdKlzIMRow87s2"
+        },
+        {
+          "rank": 12,
+          "name": "DJ ZUP RAlii",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb50f587d1c991bbaa36c4db23",
+          "genres": [],
+          "uri": "spotify:artist:6ZzWQv9hIaPGiODRE0cMEB",
+          "url": "https://open.spotify.com/artist/6ZzWQv9hIaPGiODRE0cMEB"
         },
         {
           "rank": 13,
@@ -1400,19 +1401,19 @@
         },
         {
           "rank": 2,
-          "name": "C418",
-          "image": "https://i.scdn.co/image/ab6761610000e5eba9b8234e3071836212561d19",
-          "genres": [],
-          "uri": "spotify:artist:4uFZsG1vXrPcvnZ4iSQyrx",
-          "url": "https://open.spotify.com/artist/4uFZsG1vXrPcvnZ4iSQyrx"
-        },
-        {
-          "rank": 3,
           "name": "DJ ZUP RAlii",
           "image": "https://i.scdn.co/image/ab6761610000e5eb50f587d1c991bbaa36c4db23",
           "genres": [],
           "uri": "spotify:artist:6ZzWQv9hIaPGiODRE0cMEB",
           "url": "https://open.spotify.com/artist/6ZzWQv9hIaPGiODRE0cMEB"
+        },
+        {
+          "rank": 3,
+          "name": "C418",
+          "image": "https://i.scdn.co/image/ab6761610000e5eba9b8234e3071836212561d19",
+          "genres": [],
+          "uri": "spotify:artist:4uFZsG1vXrPcvnZ4iSQyrx",
+          "url": "https://open.spotify.com/artist/4uFZsG1vXrPcvnZ4iSQyrx"
         },
         {
           "rank": 4,
