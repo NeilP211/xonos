@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-23T09:33:58.206Z",
+  "updated_at": "2026-12-23T18:39:45.616Z",
   "plays": [
-    {
-      "played_at": "2026-07-22T15:36:47.937Z",
-      "name": "Down Under",
-      "artists": [
-        "Men At Work"
-      ],
-      "album": "Business As Usual",
-      "image": "https://i.scdn.co/image/ab67616d0000b273aa5e4c9da271951ac0b31fa2",
-      "uri": "spotify:track:3ZZq9396zv8pcn5GYVhxUi",
-      "duration_ms": 222320
-    },
     {
       "played_at": "2026-07-22T15:40:39.120Z",
       "name": "Runaway",
@@ -22702,6 +22691,19 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273a16abf0dad97fd3f1ef06ebc",
       "uri": "spotify:track:72qSU1mTkBpwokctNf6KNv",
       "duration_ms": 318169
+    },
+    {
+      "played_at": "2026-12-23T17:53:28.916Z",
+      "name": "Love Potions Slowed and Reverbed",
+      "artists": [
+        "BJ Lips",
+        "princess paparazzi",
+        "BJ Lips HDD"
+      ],
+      "album": "Love Potions Slowed and Reverbed",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732aa489a08de8784ad572cacc",
+      "uri": "spotify:track:3RAtQezT066Fhi2NC0VDNZ",
+      "duration_ms": 207567
     }
   ]
 }
