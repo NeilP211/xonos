@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-24T18:18:12.547Z",
+  "updated_at": "2026-12-25T01:04:18.371Z",
   "plays": [
-    {
-      "played_at": "2026-07-22T15:40:39.120Z",
-      "name": "Runaway",
-      "artists": [
-        "Bon Jovi"
-      ],
-      "album": "Bon Jovi",
-      "image": "https://i.scdn.co/image/ab67616d0000b273ede118b5f0e159dd18d42b90",
-      "uri": "spotify:track:0X1sqQ652p1sceKM2nJlIJ",
-      "duration_ms": 230666
-    },
     {
       "played_at": "2026-07-22T15:44:22.629Z",
       "name": "Mr. Brightside",
@@ -22704,6 +22693,17 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2732aa489a08de8784ad572cacc",
       "uri": "spotify:track:3RAtQezT066Fhi2NC0VDNZ",
       "duration_ms": 207567
+    },
+    {
+      "played_at": "2026-12-24T20:17:36.325Z",
+      "name": "you broke me first",
+      "artists": [
+        "Tate McRae"
+      ],
+      "album": "TOO YOUNG TO BE SAD",
+      "image": "https://i.scdn.co/image/ab67616d0000b2737e2764c2192137c81a9e2cab",
+      "uri": "spotify:track:4l0RmWt52FxpVxMNni6i63",
+      "duration_ms": 170234
     }
   ]
 }
