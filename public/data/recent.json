@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-26T17:18:51.211Z",
+  "updated_at": "2026-12-26T21:23:31.523Z",
   "plays": [
-    {
-      "played_at": "2026-07-22T23:00:58.281Z",
-      "name": "Henry, come on",
-      "artists": [
-        "Lana Del Rey"
-      ],
-      "album": "Henry, come on",
-      "image": "https://i.scdn.co/image/ab67616d0000b2734fb0b47e965f62951205cc5a",
-      "uri": "spotify:track:6CYldrsUPBsiPtfLW4xZCl",
-      "duration_ms": 311269
-    },
     {
       "played_at": "2026-07-22T23:03:58.734Z",
       "name": "I Don't Care",
@@ -22704,6 +22693,17 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273c918a500a7d16e0cc57bc068",
       "uri": "spotify:track:0987DbecQ3zp81dhOQWOs5",
       "duration_ms": 343000
+    },
+    {
+      "played_at": "2026-12-26T20:14:21.985Z",
+      "name": "Cat",
+      "artists": [
+        "C418"
+      ],
+      "album": "Minecraft - Volume Alpha",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a6f6056c9ded5242ca245c56",
+      "uri": "spotify:track:6jKBCAD6bistV2SrVUmKfW",
+      "duration_ms": 186250
     }
   ]
 }

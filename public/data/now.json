@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-26T17:18:51.363Z",
+  "updated_at": "2026-12-26T21:23:31.639Z",
   "is_playing": false,
   "track": {
-    "name": "Blocks",
+    "name": "Cat",
     "artists": [
       "C418"
     ],
-    "album": "Minecraft - Volume Beta",
-    "image": "https://i.scdn.co/image/ab67616d0000b273c918a500a7d16e0cc57bc068",
-    "uri": "spotify:track:0987DbecQ3zp81dhOQWOs5"
+    "album": "Minecraft - Volume Alpha",
+    "image": "https://i.scdn.co/image/ab67616d0000b273a6f6056c9ded5242ca245c56",
+    "uri": "spotify:track:6jKBCAD6bistV2SrVUmKfW"
   },
-  "played_at": "2026-12-25T22:21:22.051Z"
+  "played_at": "2026-12-26T20:14:21.985Z"
 }
