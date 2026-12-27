@@ -1,52 +1,6 @@
 {
-  "updated_at": "2026-12-27T12:40:32.045Z",
+  "updated_at": "2026-12-27T19:26:10.805Z",
   "plays": [
-    {
-      "played_at": "2026-07-23T00:31:36.655Z",
-      "name": "TIMELESS - SLOWED",
-      "artists": [
-        "YXMI",
-        "evrywxre"
-      ],
-      "album": "TIMELESS",
-      "image": "https://i.scdn.co/image/ab67616d0000b273ac378f5aa0dc84e13db45c32",
-      "uri": "spotify:track:7K91aURtzolXtlcSDG0xGg",
-      "duration_ms": 92406
-    },
-    {
-      "played_at": "2026-07-23T00:33:51.021Z",
-      "name": "No Me Importa",
-      "artists": [
-        "rommulas"
-      ],
-      "album": "No Me Importa",
-      "image": "https://i.scdn.co/image/ab67616d0000b273bf2d03b1b8f7b7e4916ba25c",
-      "uri": "spotify:track:4DlYy3xKzvB0jOFudqTn76",
-      "duration_ms": 133852
-    },
-    {
-      "played_at": "2026-07-23T00:36:55.309Z",
-      "name": "Body",
-      "artists": [
-        "Russ Millions",
-        "Tion Wayne"
-      ],
-      "album": "Body",
-      "image": "https://i.scdn.co/image/ab67616d0000b2737b6f68fe66afeb11263268ed",
-      "uri": "spotify:track:3CVb6hkMrlF7eHhXi5B3PZ",
-      "duration_ms": 183829
-    },
-    {
-      "played_at": "2026-07-23T00:40:53.303Z",
-      "name": "CAN'T STOP THE FEELING! (from DreamWorks Animation's \"TROLLS\")",
-      "artists": [
-        "Justin Timberlake"
-      ],
-      "album": "TROLLS (Original Motion Picture Soundtrack)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d965d29d7dcf46ade5a8a7e4",
-      "uri": "spotify:track:1WkMMavIMc4JZ8cfMmxHkI",
-      "duration_ms": 237546
-    },
     {
       "played_at": "2026-07-23T01:43:52.849Z",
       "name": "Om Shanti Om (Medley Mix)",
@@ -22703,6 +22657,50 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273eb08a6b3ee4701755624a6ae",
       "uri": "spotify:track:4l62h4tiuUwn7eD6hxMlVQ",
       "duration_ms": 217678
+    },
+    {
+      "played_at": "2026-12-27T02:45:19.931Z",
+      "name": "Fuck the Streets",
+      "artists": [
+        "Duwap Kaine"
+      ],
+      "album": "Fuck the Streets",
+      "image": "https://i.scdn.co/image/ab67616d0000b273d3590d7d0847d323895ef8f0",
+      "uri": "spotify:track:3fan2JBBuq1DfaQDlSe1oU",
+      "duration_ms": 105299
+    },
+    {
+      "played_at": "2026-12-27T18:34:36.551Z",
+      "name": "Embrace",
+      "artists": [
+        "Pastel Ghost"
+      ],
+      "album": "Abyss",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736bbea59f1d07d69f8ca5350b",
+      "uri": "spotify:track:1wszdDUhlil6EH3SRkmTZL",
+      "duration_ms": 204124
+    },
+    {
+      "played_at": "2026-12-27T18:36:46.147Z",
+      "name": "Never Let Go (Of Me) - Slowed",
+      "artists": [
+        "Baltra"
+      ],
+      "album": "Never Let Go (Of Me) [Heist Edit]",
+      "image": "https://i.scdn.co/image/ab67616d0000b273d38880429217973f5e060735",
+      "uri": "spotify:track:1c6d99yhgZmHyJOLF9E2oK",
+      "duration_ms": 94028
+    },
+    {
+      "played_at": "2026-12-27T18:41:26.441Z",
+      "name": "Keep Your Eyes Peeled",
+      "artists": [
+        "ULTRA SUNN"
+      ],
+      "album": "Keep Your Eyes Peeled",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732726a64af5c2a9ad73004585",
+      "uri": "spotify:track:6nVcTcGpoa9eqmyWdNcH72",
+      "duration_ms": 230945
     }
   ]
 }
