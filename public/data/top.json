@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T04:21:35.390Z",
+  "generated_at": "2026-12-27T12:40:31.915Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -1555,6 +1555,14 @@
         },
         {
           "rank": 20,
+          "name": "Lady Gaga",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebaadc18cac8d48124357c38e6",
+          "genres": [],
+          "uri": "spotify:artist:1HY2Jd0NmPuamShAr6KMms",
+          "url": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+        },
+        {
+          "rank": 21,
           "name": "STAKILLAZ",
           "image": "https://i.scdn.co/image/ab6761610000e5ebb71d233f498560de3efadeb2",
           "genres": [],
@@ -1562,20 +1570,12 @@
           "url": "https://open.spotify.com/artist/44tWGthIqM3mm0ngpslGO9"
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "East Duo",
           "image": "https://i.scdn.co/image/ab6761610000e5ebf90a5b8db7f3245888e61591",
           "genres": [],
           "uri": "spotify:artist:42v0kfdXXwjA3cLRr4DTyY",
           "url": "https://open.spotify.com/artist/42v0kfdXXwjA3cLRr4DTyY"
-        },
-        {
-          "rank": 22,
-          "name": "Lady Gaga",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebaadc18cac8d48124357c38e6",
-          "genres": [],
-          "uri": "spotify:artist:1HY2Jd0NmPuamShAr6KMms",
-          "url": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
         },
         {
           "rank": 23,
