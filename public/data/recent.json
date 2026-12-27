@@ -1,52 +1,6 @@
 {
-  "updated_at": "2026-12-26T21:23:31.523Z",
+  "updated_at": "2026-12-27T04:21:35.512Z",
   "plays": [
-    {
-      "played_at": "2026-07-22T23:03:58.734Z",
-      "name": "I Don't Care",
-      "artists": [
-        "VIOLENT VIRA"
-      ],
-      "album": "I Don't Care",
-      "image": "https://i.scdn.co/image/ab67616d0000b273ee4633de5a5cc7742134139d",
-      "uri": "spotify:track:1OY9W4ZohLPBVqkNmEUNGH",
-      "duration_ms": 181028
-    },
-    {
-      "played_at": "2026-07-23T00:21:33.877Z",
-      "name": "Vlone - Super Slowed Hardcore Remix",
-      "artists": [
-        "tapzen"
-      ],
-      "album": "Vlone (Hardcore Remix)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273ed645c5b22f10ea4d0821036",
-      "uri": "spotify:track:6LwBcLU3L2wDNAb0O160iS",
-      "duration_ms": 156894
-    },
-    {
-      "played_at": "2026-07-23T00:22:56.265Z",
-      "name": "IN THE H3ART #HARDSTYLE - slowed",
-      "artists": [
-        "AD0RKEN",
-        "wintr"
-      ],
-      "album": "IN THE H3ART #HARDSTYLE",
-      "image": "https://i.scdn.co/image/ab67616d0000b2730a788704826cfe1e2d05566a",
-      "uri": "spotify:track:4lTAzBnaUjRp9g8tdeDOui",
-      "duration_ms": 75880
-    },
-    {
-      "played_at": "2026-07-23T00:24:26.369Z",
-      "name": "UPAST - Sped Up",
-      "artists": [
-        "HELLBLADE",
-        "Asphiphilia"
-      ],
-      "album": "UPAST",
-      "image": "https://i.scdn.co/image/ab67616d0000b273c721587bfc9e025ad5199e76",
-      "uri": "spotify:track:2EWsY476CQS627mVj4Hrk0",
-      "duration_ms": 76794
-    },
     {
       "played_at": "2026-07-23T00:31:36.655Z",
       "name": "TIMELESS - SLOWED",
@@ -22704,6 +22658,51 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273a6f6056c9ded5242ca245c56",
       "uri": "spotify:track:6jKBCAD6bistV2SrVUmKfW",
       "duration_ms": 186250
+    },
+    {
+      "played_at": "2026-12-26T20:14:22.779Z",
+      "name": "Wait",
+      "artists": [
+        "C418"
+      ],
+      "album": "Minecraft - Volume Beta",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c918a500a7d16e0cc57bc068",
+      "uri": "spotify:track:1erJrot5N1Oq7tVzOH42ob",
+      "duration_ms": 234484
+    },
+    {
+      "played_at": "2026-12-26T22:14:25.356Z",
+      "name": "Lovesick",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched",
+      "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
+      "uri": "spotify:track:39fD0qvjgk8RarJnoBiDTx",
+      "duration_ms": 225360
+    },
+    {
+      "played_at": "2026-12-27T01:28:39.670Z",
+      "name": "Judas",
+      "artists": [
+        "Lady Gaga"
+      ],
+      "album": "Born This Way",
+      "image": "https://i.scdn.co/image/ab67616d0000b2734ba15b951a5cff36133ca5bd",
+      "uri": "spotify:track:0QkWikH5Z3U0f79T9iuF6c",
+      "duration_ms": 249066
+    },
+    {
+      "played_at": "2026-12-27T01:54:40.847Z",
+      "name": "It's Everyday Bro",
+      "artists": [
+        "Jake Paul",
+        "Team 10"
+      ],
+      "album": "It's Everyday Bro",
+      "image": "https://i.scdn.co/image/ab67616d0000b273eb08a6b3ee4701755624a6ae",
+      "uri": "spotify:track:4l62h4tiuUwn7eD6hxMlVQ",
+      "duration_ms": 217678
     }
   ]
 }

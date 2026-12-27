@@ -1,14 +1,15 @@
 {
-  "updated_at": "2026-12-26T21:23:31.639Z",
+  "updated_at": "2026-12-27T04:21:35.620Z",
   "is_playing": false,
   "track": {
-    "name": "Cat",
+    "name": "It's Everyday Bro",
     "artists": [
-      "C418"
+      "Jake Paul",
+      "Team 10"
     ],
-    "album": "Minecraft - Volume Alpha",
-    "image": "https://i.scdn.co/image/ab67616d0000b273a6f6056c9ded5242ca245c56",
-    "uri": "spotify:track:6jKBCAD6bistV2SrVUmKfW"
+    "album": "It's Everyday Bro",
+    "image": "https://i.scdn.co/image/ab67616d0000b273eb08a6b3ee4701755624a6ae",
+    "uri": "spotify:track:4l62h4tiuUwn7eD6hxMlVQ"
   },
-  "played_at": "2026-12-26T20:14:21.985Z"
+  "played_at": "2026-12-27T01:54:40.847Z"
 }

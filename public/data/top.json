@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:23:31.323Z",
+  "generated_at": "2026-12-27T04:21:35.390Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -94,6 +94,18 @@
         },
         {
           "rank": 8,
+          "name": "God Church",
+          "artists": [
+            "Ricegum"
+          ],
+          "album": "God Church",
+          "image": "https://i.scdn.co/image/ab67616d0000b2731234d152f38c6d60aa04a21d",
+          "uri": "spotify:track:6vSCM2SU46QPusXLiy0kjz",
+          "url": "https://open.spotify.com/track/6vSCM2SU46QPusXLiy0kjz",
+          "duration_ms": 150622
+        },
+        {
+          "rank": 9,
           "name": "Lovely",
           "artists": [
             "Vishal-Shekhar",
@@ -112,7 +124,7 @@
           "duration_ms": 220714
         },
         {
-          "rank": 9,
+          "rank": 10,
           "name": "All I Need",
           "artists": [
             "Clams Casino"
@@ -124,7 +136,7 @@
           "duration_ms": 224417
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "Thoughts While Incarcerated",
           "artists": [
             "Glokk40Spaz"
@@ -136,19 +148,20 @@
           "duration_ms": 221387
         },
         {
-          "rank": 11,
-          "name": "God Church",
+          "rank": 12,
+          "name": "It's Everyday Bro",
           "artists": [
-            "Ricegum"
+            "Jake Paul",
+            "Team 10"
           ],
-          "album": "God Church",
-          "image": "https://i.scdn.co/image/ab67616d0000b2731234d152f38c6d60aa04a21d",
-          "uri": "spotify:track:6vSCM2SU46QPusXLiy0kjz",
-          "url": "https://open.spotify.com/track/6vSCM2SU46QPusXLiy0kjz",
-          "duration_ms": 150622
+          "album": "It's Everyday Bro",
+          "image": "https://i.scdn.co/image/ab67616d0000b273eb08a6b3ee4701755624a6ae",
+          "uri": "spotify:track:4l62h4tiuUwn7eD6hxMlVQ",
+          "url": "https://open.spotify.com/track/4l62h4tiuUwn7eD6hxMlVQ",
+          "duration_ms": 217678
         },
         {
-          "rank": 12,
+          "rank": 13,
           "name": "Feeliinuu",
           "artists": [
             "Nettspend"
@@ -160,7 +173,7 @@
           "duration_ms": 71726
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Void",
           "artists": [
             "Tevvez"
@@ -172,7 +185,7 @@
           "duration_ms": 209040
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Suntem Made In Romania",
           "artists": [
             "Ionut Cercel"
@@ -184,7 +197,7 @@
           "duration_ms": 245382
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "cachalot - Very Slowed",
           "artists": [
             "Lyke"
@@ -196,7 +209,7 @@
           "duration_ms": 185806
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "tell me that u love me (slowed)",
           "artists": [
             "SUICIDAL-IDOL",
@@ -209,7 +222,19 @@
           "duration_ms": 149860
         },
         {
-          "rank": 17,
+          "rank": 18,
+          "name": "Taswell",
+          "artists": [
+            "C418"
+          ],
+          "album": "Minecraft - Volume Beta",
+          "image": "https://i.scdn.co/image/ab67616d0000b273c918a500a7d16e0cc57bc068",
+          "uri": "spotify:track:5nvrEMlT3kq34aTj8Bk4pk",
+          "url": "https://open.spotify.com/track/5nvrEMlT3kq34aTj8Bk4pk",
+          "duration_ms": 515500
+        },
+        {
+          "rank": 19,
           "name": "Evil Twins",
           "artists": [
             "SugarHill Keem",
@@ -222,7 +247,7 @@
           "duration_ms": 135274
         },
         {
-          "rank": 18,
+          "rank": 20,
           "name": "Never Forget You",
           "artists": [
             "Zara Larsson",
@@ -235,7 +260,7 @@
           "duration_ms": 212574
         },
         {
-          "rank": 19,
+          "rank": 21,
           "name": "Copy My Flow",
           "artists": [
             "Glokk40Spaz"
@@ -247,7 +272,7 @@
           "duration_ms": 78393
         },
         {
-          "rank": 20,
+          "rank": 22,
           "name": "بسبوس عاشق بسة",
           "artists": [
             "المايسترو محمد الشيخ"
@@ -259,7 +284,7 @@
           "duration_ms": 212324
         },
         {
-          "rank": 21,
+          "rank": 23,
           "name": "shoulder bop",
           "artists": [
             "dolo b z",
@@ -272,7 +297,7 @@
           "duration_ms": 114821
         },
         {
-          "rank": 22,
+          "rank": 24,
           "name": "Lovers From The Past",
           "artists": [
             "Mareux"
@@ -284,19 +309,7 @@
           "duration_ms": 199280
         },
         {
-          "rank": 23,
-          "name": "Taswell",
-          "artists": [
-            "C418"
-          ],
-          "album": "Minecraft - Volume Beta",
-          "image": "https://i.scdn.co/image/ab67616d0000b273c918a500a7d16e0cc57bc068",
-          "uri": "spotify:track:5nvrEMlT3kq34aTj8Bk4pk",
-          "url": "https://open.spotify.com/track/5nvrEMlT3kq34aTj8Bk4pk",
-          "duration_ms": 515500
-        },
-        {
-          "rank": 24,
+          "rank": 25,
           "name": "worry - ultra slowed",
           "artists": [
             "LONOWN",
@@ -309,7 +322,7 @@
           "duration_ms": 255591
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "I Dont Like You",
           "artists": [
             "Deproved"
@@ -321,7 +334,20 @@
           "duration_ms": 109923
         },
         {
-          "rank": 26,
+          "rank": 27,
+          "name": "Hips Don't Lie (feat. Wyclef Jean)",
+          "artists": [
+            "Shakira",
+            "Wyclef Jean"
+          ],
+          "album": "Oral Fixation, Vol. 2 (Expanded Edition)",
+          "image": "https://i.scdn.co/image/ab67616d0000b27385432abc16fd92be0d435cb9",
+          "uri": "spotify:track:3d0WouFnFmr0K3kjeza3fF",
+          "url": "https://open.spotify.com/track/3d0WouFnFmr0K3kjeza3fF",
+          "duration_ms": 220360
+        },
+        {
+          "rank": 28,
           "name": "Cruel World",
           "artists": [
             "Lana Del Rey"
@@ -333,7 +359,7 @@
           "duration_ms": 399083
         },
         {
-          "rank": 27,
+          "rank": 29,
           "name": "White Mustang",
           "artists": [
             "Lana Del Rey"
@@ -345,19 +371,7 @@
           "duration_ms": 164710
         },
         {
-          "rank": 28,
-          "name": "Warmth",
-          "artists": [
-            "C418"
-          ],
-          "album": "Minecraft - Volume Beta",
-          "image": "https://i.scdn.co/image/ab67616d0000b273c918a500a7d16e0cc57bc068",
-          "uri": "spotify:track:5tcpY8RPLxJ9X7O5AFFZLQ",
-          "url": "https://open.spotify.com/track/5tcpY8RPLxJ9X7O5AFFZLQ",
-          "duration_ms": 239379
-        },
-        {
-          "rank": 29,
+          "rank": 30,
           "name": "You Know You Like It",
           "artists": [
             "DJ Snake",
@@ -368,18 +382,6 @@
           "uri": "spotify:track:57kR5SniQIbsbVoIjjOUDa",
           "url": "https://open.spotify.com/track/57kR5SniQIbsbVoIjjOUDa",
           "duration_ms": 247266
-        },
-        {
-          "rank": 30,
-          "name": "Million Dollar Man",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Born To Die (Deluxe Version)",
-          "image": "https://i.scdn.co/image/ab67616d0000b273959280fee07d485cb5b56fe7",
-          "uri": "spotify:track:0paJjxpy0kWNWZLrmCNrtC",
-          "url": "https://open.spotify.com/track/0paJjxpy0kWNWZLrmCNrtC",
-          "duration_ms": 230120
         },
         {
           "rank": 31,
@@ -532,19 +534,6 @@
         },
         {
           "rank": 43,
-          "name": "It's Everyday Bro",
-          "artists": [
-            "Jake Paul",
-            "Team 10"
-          ],
-          "album": "It's Everyday Bro",
-          "image": "https://i.scdn.co/image/ab67616d0000b273eb08a6b3ee4701755624a6ae",
-          "uri": "spotify:track:4l62h4tiuUwn7eD6hxMlVQ",
-          "url": "https://open.spotify.com/track/4l62h4tiuUwn7eD6hxMlVQ",
-          "duration_ms": 217678
-        },
-        {
-          "rank": 44,
           "name": "satanic",
           "artists": [
             "xaviersobased"
@@ -556,7 +545,7 @@
           "duration_ms": 68623
         },
         {
-          "rank": 45,
+          "rank": 44,
           "name": "Demons",
           "artists": [
             "Imagine Dragons"
@@ -568,7 +557,7 @@
           "duration_ms": 177506
         },
         {
-          "rank": 46,
+          "rank": 45,
           "name": "glamur)",
           "artists": [
             "DJ ZUP RAlii"
@@ -580,7 +569,7 @@
           "duration_ms": 90500
         },
         {
-          "rank": 47,
+          "rank": 46,
           "name": "Massive X Touch Me",
           "artists": [
             "NovaX",
@@ -593,7 +582,7 @@
           "duration_ms": 174160
         },
         {
-          "rank": 48,
+          "rank": 47,
           "name": "Nothing Here But Goodbye - Radio Edit",
           "artists": [
             "Radion6",
@@ -606,7 +595,7 @@
           "duration_ms": 211022
         },
         {
-          "rank": 49,
+          "rank": 48,
           "name": "No Time",
           "artists": [
             "Tevvez"
@@ -618,7 +607,7 @@
           "duration_ms": 111412
         },
         {
-          "rank": 50,
+          "rank": 49,
           "name": "Sheila Ki Jawani",
           "artists": [
             "Vishal-Shekhar",
@@ -630,27 +619,23 @@
           "uri": "spotify:track:6VbmeIWTbNHM5uqoW7GTE4",
           "url": "https://open.spotify.com/track/6VbmeIWTbNHM5uqoW7GTE4",
           "duration_ms": 281707
+        },
+        {
+          "rank": 50,
+          "name": "в коже",
+          "artists": [
+            "DJ ZUP RAlii"
+          ],
+          "album": "в коже",
+          "image": "https://i.scdn.co/image/ab67616d0000b273637f6aabb8eed0c948064f32",
+          "uri": "spotify:track:7A6wPMHkFdxQTq1Ro6R7pr",
+          "url": "https://open.spotify.com/track/7A6wPMHkFdxQTq1Ro6R7pr",
+          "duration_ms": 109793
         }
       ],
       "artists": [
         {
           "rank": 1,
-          "name": "C418",
-          "image": "https://i.scdn.co/image/ab6761610000e5eba9b8234e3071836212561d19",
-          "genres": [],
-          "uri": "spotify:artist:4uFZsG1vXrPcvnZ4iSQyrx",
-          "url": "https://open.spotify.com/artist/4uFZsG1vXrPcvnZ4iSQyrx"
-        },
-        {
-          "rank": 2,
-          "name": "Lana Del Rey",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebb99cacf8acd5378206767261",
-          "genres": [],
-          "uri": "spotify:artist:00FQb4jTyendYWaN8pK0wa",
-          "url": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
-        },
-        {
-          "rank": 3,
           "name": "Nettspend",
           "image": "https://i.scdn.co/image/ab6761610000e5eb707e9168855338707cb1ce4a",
           "genres": [],
@@ -658,12 +643,28 @@
           "url": "https://open.spotify.com/artist/2jl4qd6UbzeCmImT4nWbtA"
         },
         {
-          "rank": 4,
+          "rank": 2,
           "name": "Glokk40Spaz",
           "image": "https://i.scdn.co/image/ab6761610000e5eb8a9e99eb3d0dd4c6a5b7209b",
           "genres": [],
           "uri": "spotify:artist:7p9z8XOXVNeBNvs9EOxX2W",
           "url": "https://open.spotify.com/artist/7p9z8XOXVNeBNvs9EOxX2W"
+        },
+        {
+          "rank": 3,
+          "name": "Lana Del Rey",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebb99cacf8acd5378206767261",
+          "genres": [],
+          "uri": "spotify:artist:00FQb4jTyendYWaN8pK0wa",
+          "url": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+        },
+        {
+          "rank": 4,
+          "name": "C418",
+          "image": "https://i.scdn.co/image/ab6761610000e5eba9b8234e3071836212561d19",
+          "genres": [],
+          "uri": "spotify:artist:4uFZsG1vXrPcvnZ4iSQyrx",
+          "url": "https://open.spotify.com/artist/4uFZsG1vXrPcvnZ4iSQyrx"
         },
         {
           "rank": 5,
