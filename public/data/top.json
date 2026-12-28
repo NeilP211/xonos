@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:26:10.678Z",
+  "generated_at": "2026-12-28T00:34:02.540Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -448,6 +448,18 @@
         },
         {
           "rank": 36,
+          "name": "Fuck the Streets",
+          "artists": [
+            "Duwap Kaine"
+          ],
+          "album": "Fuck the Streets",
+          "image": "https://i.scdn.co/image/ab67616d0000b273d3590d7d0847d323895ef8f0",
+          "uri": "spotify:track:3fan2JBBuq1DfaQDlSe1oU",
+          "url": "https://open.spotify.com/track/3fan2JBBuq1DfaQDlSe1oU",
+          "duration_ms": 105299
+        },
+        {
+          "rank": 37,
           "name": "run run run",
           "artists": [
             "rebug"
@@ -459,7 +471,7 @@
           "duration_ms": 79464
         },
         {
-          "rank": 37,
+          "rank": 38,
           "name": "Yugoslavskiy Groove - Slowed + Reverb",
           "artists": [
             "Xodyl"
@@ -471,7 +483,7 @@
           "duration_ms": 67200
         },
         {
-          "rank": 38,
+          "rank": 39,
           "name": "Diet Mountain Dew",
           "artists": [
             "Lana Del Rey"
@@ -483,7 +495,7 @@
           "duration_ms": 222920
         },
         {
-          "rank": 39,
+          "rank": 40,
           "name": "Dreams pt. II",
           "artists": [
             "Lost Sky",
@@ -496,7 +508,7 @@
           "duration_ms": 215196
         },
         {
-          "rank": 40,
+          "rank": 41,
           "name": "Im Inna Band",
           "artists": [
             "Glokk40Spaz"
@@ -508,7 +520,7 @@
           "duration_ms": 194951
         },
         {
-          "rank": 41,
+          "rank": 42,
           "name": "Dark Horse",
           "artists": [
             "Katy Perry",
@@ -521,7 +533,7 @@
           "duration_ms": 215672
         },
         {
-          "rank": 42,
+          "rank": 43,
           "name": "you broke me first",
           "artists": [
             "Tate McRae"
@@ -533,7 +545,7 @@
           "duration_ms": 170234
         },
         {
-          "rank": 43,
+          "rank": 44,
           "name": "satanic",
           "artists": [
             "xaviersobased"
@@ -545,7 +557,7 @@
           "duration_ms": 68623
         },
         {
-          "rank": 44,
+          "rank": 45,
           "name": "Demons",
           "artists": [
             "Imagine Dragons"
@@ -557,7 +569,7 @@
           "duration_ms": 177506
         },
         {
-          "rank": 45,
+          "rank": 46,
           "name": "glamur)",
           "artists": [
             "DJ ZUP RAlii"
@@ -569,7 +581,7 @@
           "duration_ms": 90500
         },
         {
-          "rank": 46,
+          "rank": 47,
           "name": "Massive X Touch Me",
           "artists": [
             "NovaX",
@@ -582,7 +594,7 @@
           "duration_ms": 174160
         },
         {
-          "rank": 47,
+          "rank": 48,
           "name": "Nothing Here But Goodbye - Radio Edit",
           "artists": [
             "Radion6",
@@ -595,7 +607,7 @@
           "duration_ms": 211022
         },
         {
-          "rank": 48,
+          "rank": 49,
           "name": "No Time",
           "artists": [
             "Tevvez"
@@ -607,7 +619,7 @@
           "duration_ms": 111412
         },
         {
-          "rank": 49,
+          "rank": 50,
           "name": "Sheila Ki Jawani",
           "artists": [
             "Vishal-Shekhar",
@@ -619,18 +631,6 @@
           "uri": "spotify:track:6VbmeIWTbNHM5uqoW7GTE4",
           "url": "https://open.spotify.com/track/6VbmeIWTbNHM5uqoW7GTE4",
           "duration_ms": 281707
-        },
-        {
-          "rank": 50,
-          "name": "в коже",
-          "artists": [
-            "DJ ZUP RAlii"
-          ],
-          "album": "в коже",
-          "image": "https://i.scdn.co/image/ab67616d0000b273637f6aabb8eed0c948064f32",
-          "uri": "spotify:track:7A6wPMHkFdxQTq1Ro6R7pr",
-          "url": "https://open.spotify.com/track/7A6wPMHkFdxQTq1Ro6R7pr",
-          "duration_ms": 109793
         }
       ],
       "artists": [
@@ -756,6 +756,14 @@
         },
         {
           "rank": 16,
+          "name": "Pastel Ghost",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb8a20e785e4bdc296ebd54d68",
+          "genres": [],
+          "uri": "spotify:artist:06O23tLg0or676h8EEzH7W",
+          "url": "https://open.spotify.com/artist/06O23tLg0or676h8EEzH7W"
+        },
+        {
+          "rank": 17,
           "name": "nleave",
           "image": "https://i.scdn.co/image/ab67616d0000b273ae9c0f9fdb4cc7cb34b4ba9b",
           "genres": [],
@@ -763,7 +771,7 @@
           "url": "https://open.spotify.com/artist/2qmEE4y9DWpAXbFdZOQAeC"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "LONOWN",
           "image": "https://i.scdn.co/image/ab6761610000e5eb8430afc9d75e1b6e8caa4b22",
           "genres": [],
