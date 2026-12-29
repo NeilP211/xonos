@@ -1,28 +1,6 @@
 {
-  "updated_at": "2026-12-29T14:39:44.413Z",
+  "updated_at": "2026-12-29T21:43:57.131Z",
   "plays": [
-    {
-      "played_at": "2026-07-23T01:57:04.115Z",
-      "name": "Summer Of '69",
-      "artists": [
-        "Bryan Adams"
-      ],
-      "album": "Reckless (30th Anniversary / Deluxe Edition)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273cf1fee2a55e98e22bf358512",
-      "uri": "spotify:track:0GONea6G2XdnHWjNZd6zt3",
-      "duration_ms": 216053
-    },
-    {
-      "played_at": "2026-07-23T02:19:44.623Z",
-      "name": "Loving Machine",
-      "artists": [
-        "TV Girl"
-      ],
-      "album": "Who Really Cares",
-      "image": "https://i.scdn.co/image/ab67616d0000b27332f5fec7a879ed6ef28f0dfd",
-      "uri": "spotify:track:7JEzAlwHhCD2M1cYE6BeqJ",
-      "duration_ms": 227000
-    },
     {
       "played_at": "2026-07-23T02:28:28.088Z",
       "name": "Cigarettes out the Window",
@@ -22695,6 +22673,28 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273b88352abbf7933674c0e0678",
       "uri": "spotify:track:5VGAlq9o0u09jZavGLUfdo",
       "duration_ms": 238266
+    },
+    {
+      "played_at": "2026-12-29T19:48:25.627Z",
+      "name": "Love Buzz",
+      "artists": [
+        "Nirvana"
+      ],
+      "album": "Bleach",
+      "image": "https://i.scdn.co/image/ab67616d0000b27397507fd22fb690cb9085a864",
+      "uri": "spotify:track:5muVpPu8Fj9fXfDbbqDdrZ",
+      "duration_ms": 215203
+    },
+    {
+      "played_at": "2026-12-29T19:52:44.634Z",
+      "name": "Bullet With Butterfly Wings",
+      "artists": [
+        "The Smashing Pumpkins"
+      ],
+      "album": "Mellon Collie And The Infinite Sadness (30th Anniversary Edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f04ed92dca9611bdcd3120b3",
+      "uri": "spotify:track:0KwS7UzjiMQQCRELu6GStg",
+      "duration_ms": 258488
     }
   ]
 }
