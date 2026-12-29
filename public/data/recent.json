@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-28T21:58:41.698Z",
+  "updated_at": "2026-12-29T05:56:23.413Z",
   "plays": [
-    {
-      "played_at": "2026-07-23T01:43:52.849Z",
-      "name": "Om Shanti Om (Medley Mix)",
-      "artists": [
-        "Shreya Ghoshal",
-        "Abhijeet",
-        "Sukhwinder Singh",
-        "Shaan",
-        "Jackie V",
-        "Vishal-Shekhar",
-        "Javed Akhtar"
-      ],
-      "album": "Om Shanti Om",
-      "image": "https://i.scdn.co/image/ab67616d0000b273675b3f7dea80153c73581e5e",
-      "uri": "spotify:track:0YL5pioc2QasxcXyjh0zRT",
-      "duration_ms": 366084
-    },
     {
       "played_at": "2026-07-23T01:57:04.115Z",
       "name": "Summer Of '69",
@@ -22701,6 +22684,17 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2732726a64af5c2a9ad73004585",
       "uri": "spotify:track:6nVcTcGpoa9eqmyWdNcH72",
       "duration_ms": 230945
+    },
+    {
+      "played_at": "2026-12-27T18:54:50.216Z",
+      "name": "REPULSIVE IN ITS SPLENDID BEAUTY",
+      "artists": [
+        "Crowbar"
+      ],
+      "album": "Sonic Excess In Its Purest Form",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b88352abbf7933674c0e0678",
+      "uri": "spotify:track:5VGAlq9o0u09jZavGLUfdo",
+      "duration_ms": 238266
     }
   ]
 }
