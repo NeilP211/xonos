@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:40:31.182Z",
+  "generated_at": "2026-12-30T21:02:51.759Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -236,6 +236,19 @@
         },
         {
           "rank": 19,
+          "name": "Yaar Naa Miley (From \"Kick\")",
+          "artists": [
+            "Yo Yo Honey Singh",
+            "Jasmine Sandlas"
+          ],
+          "album": "Yo Yo Honey Singh Is Back",
+          "image": "https://i.scdn.co/image/ab67616d0000b2734ba2466aa6c47a2a87afd079",
+          "uri": "spotify:track:0qzuXwxORXTwSsBU2aJGj5",
+          "url": "https://open.spotify.com/track/0qzuXwxORXTwSsBU2aJGj5",
+          "duration_ms": 243206
+        },
+        {
+          "rank": 20,
           "name": "Taswell",
           "artists": [
             "C418"
@@ -247,7 +260,7 @@
           "duration_ms": 515500
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "Suntem Made In Romania",
           "artists": [
             "Ionut Cercel"
@@ -259,7 +272,7 @@
           "duration_ms": 245382
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "Evil Twins",
           "artists": [
             "SugarHill Keem",
@@ -272,7 +285,7 @@
           "duration_ms": 135274
         },
         {
-          "rank": 22,
+          "rank": 23,
           "name": "Never Forget You",
           "artists": [
             "Zara Larsson",
@@ -285,7 +298,7 @@
           "duration_ms": 212574
         },
         {
-          "rank": 23,
+          "rank": 24,
           "name": "Shelter Me",
           "artists": [
             "Dart Rayne",
@@ -299,7 +312,7 @@
           "duration_ms": 236375
         },
         {
-          "rank": 24,
+          "rank": 25,
           "name": "Copy My Flow",
           "artists": [
             "Glokk40Spaz"
@@ -311,7 +324,7 @@
           "duration_ms": 78393
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "بسبوس عاشق بسة",
           "artists": [
             "المايسترو محمد الشيخ"
@@ -323,7 +336,7 @@
           "duration_ms": 212324
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "run run run",
           "artists": [
             "rebug"
@@ -335,7 +348,7 @@
           "duration_ms": 79464
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "Lovers From The Past",
           "artists": [
             "Mareux"
@@ -347,7 +360,7 @@
           "duration_ms": 199280
         },
         {
-          "rank": 28,
+          "rank": 29,
           "name": "worry - ultra slowed",
           "artists": [
             "LONOWN",
@@ -360,7 +373,7 @@
           "duration_ms": 255591
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "I Dont Like You",
           "artists": [
             "Deproved"
@@ -372,7 +385,7 @@
           "duration_ms": 109923
         },
         {
-          "rank": 30,
+          "rank": 31,
           "name": "Hips Don't Lie (feat. Wyclef Jean)",
           "artists": [
             "Shakira",
@@ -385,7 +398,7 @@
           "duration_ms": 220360
         },
         {
-          "rank": 31,
+          "rank": 32,
           "name": "Nothing Here But Goodbye - Radio Edit",
           "artists": [
             "Radion6",
@@ -398,7 +411,7 @@
           "duration_ms": 211022
         },
         {
-          "rank": 32,
+          "rank": 33,
           "name": "Cruel World",
           "artists": [
             "Lana Del Rey"
@@ -410,7 +423,7 @@
           "duration_ms": 399083
         },
         {
-          "rank": 33,
+          "rank": 34,
           "name": "White Mustang",
           "artists": [
             "Lana Del Rey"
@@ -422,7 +435,21 @@
           "duration_ms": 164710
         },
         {
-          "rank": 34,
+          "rank": 35,
+          "name": "Sheila Ki Jawani",
+          "artists": [
+            "Vishal-Shekhar",
+            "Sunidhi Chauhan",
+            "Vishal Dadlani"
+          ],
+          "album": "Tees Maar Khan",
+          "image": "https://i.scdn.co/image/ab67616d0000b273e161b7d9548d5cb40af46639",
+          "uri": "spotify:track:6VbmeIWTbNHM5uqoW7GTE4",
+          "url": "https://open.spotify.com/track/6VbmeIWTbNHM5uqoW7GTE4",
+          "duration_ms": 281707
+        },
+        {
+          "rank": 36,
           "name": "You Know You Like It",
           "artists": [
             "DJ Snake",
@@ -435,7 +462,7 @@
           "duration_ms": 247266
         },
         {
-          "rank": 35,
+          "rank": 37,
           "name": "Thinking About You (feat. Ayah Marar)",
           "artists": [
             "Calvin Harris",
@@ -448,7 +475,7 @@
           "duration_ms": 247933
         },
         {
-          "rank": 36,
+          "rank": 38,
           "name": "Dead Swamp",
           "artists": [
             "Sandbox Interactive",
@@ -461,7 +488,7 @@
           "duration_ms": 116569
         },
         {
-          "rank": 37,
+          "rank": 39,
           "name": "Yung Nigga Shit",
           "artists": [
             "2wo2imes",
@@ -474,7 +501,7 @@
           "duration_ms": 135510
         },
         {
-          "rank": 38,
+          "rank": 40,
           "name": "trey pound",
           "artists": [
             "xaviersobased"
@@ -486,7 +513,7 @@
           "duration_ms": 69000
         },
         {
-          "rank": 39,
+          "rank": 41,
           "name": "Yooo",
           "artists": [
             "Nettspend"
@@ -498,7 +525,7 @@
           "duration_ms": 77135
         },
         {
-          "rank": 40,
+          "rank": 42,
           "name": "Something In The Way - Remastered",
           "artists": [
             "Nirvana"
@@ -510,7 +537,7 @@
           "duration_ms": 232203
         },
         {
-          "rank": 41,
+          "rank": 43,
           "name": "Fuck the Streets",
           "artists": [
             "Duwap Kaine"
@@ -522,7 +549,7 @@
           "duration_ms": 105299
         },
         {
-          "rank": 42,
+          "rank": 44,
           "name": "Yugoslavskiy Groove - Slowed + Reverb",
           "artists": [
             "Xodyl"
@@ -534,7 +561,7 @@
           "duration_ms": 67200
         },
         {
-          "rank": 43,
+          "rank": 45,
           "name": "Diet Mountain Dew",
           "artists": [
             "Lana Del Rey"
@@ -546,7 +573,7 @@
           "duration_ms": 222920
         },
         {
-          "rank": 44,
+          "rank": 46,
           "name": "Dreams pt. II",
           "artists": [
             "Lost Sky",
@@ -559,7 +586,7 @@
           "duration_ms": 215196
         },
         {
-          "rank": 45,
+          "rank": 47,
           "name": "Im Inna Band",
           "artists": [
             "Glokk40Spaz"
@@ -571,7 +598,7 @@
           "duration_ms": 194951
         },
         {
-          "rank": 46,
+          "rank": 48,
           "name": "Dark Horse",
           "artists": [
             "Katy Perry",
@@ -584,7 +611,7 @@
           "duration_ms": 215672
         },
         {
-          "rank": 47,
+          "rank": 49,
           "name": "you broke me first",
           "artists": [
             "Tate McRae"
@@ -596,7 +623,7 @@
           "duration_ms": 170234
         },
         {
-          "rank": 48,
+          "rank": 50,
           "name": "ecstacy - super slowed",
           "artists": [
             "SUICIDAL-IDOL"
@@ -606,30 +633,6 @@
           "uri": "spotify:track:4piafr7YSZHYgPvH4n4NeE",
           "url": "https://open.spotify.com/track/4piafr7YSZHYgPvH4n4NeE",
           "duration_ms": 136348
-        },
-        {
-          "rank": 49,
-          "name": "satanic",
-          "artists": [
-            "xaviersobased"
-          ],
-          "album": "install",
-          "image": "https://i.scdn.co/image/ab67616d0000b273f992ead5ae4ab2f9e71721b5",
-          "uri": "spotify:track:5UkaaXK9Peo7WBZ3ckq1sk",
-          "url": "https://open.spotify.com/track/5UkaaXK9Peo7WBZ3ckq1sk",
-          "duration_ms": 68623
-        },
-        {
-          "rank": 50,
-          "name": "Demons",
-          "artists": [
-            "Imagine Dragons"
-          ],
-          "album": "Night Visions",
-          "image": "https://i.scdn.co/image/ab67616d0000b273407bd04707c463bbb3410737",
-          "uri": "spotify:track:5qaEfEh1AtSdrdrByCP7qR",
-          "url": "https://open.spotify.com/track/5qaEfEh1AtSdrdrByCP7qR",
-          "duration_ms": 177506
         }
       ],
       "artists": [
