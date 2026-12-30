@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:43:56.963Z",
+  "generated_at": "2026-12-30T04:57:30.686Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -82,6 +82,19 @@
         },
         {
           "rank": 7,
+          "name": "It's Everyday Bro",
+          "artists": [
+            "Jake Paul",
+            "Team 10"
+          ],
+          "album": "It's Everyday Bro",
+          "image": "https://i.scdn.co/image/ab67616d0000b273eb08a6b3ee4701755624a6ae",
+          "uri": "spotify:track:4l62h4tiuUwn7eD6hxMlVQ",
+          "url": "https://open.spotify.com/track/4l62h4tiuUwn7eD6hxMlVQ",
+          "duration_ms": 217678
+        },
+        {
+          "rank": 8,
           "name": "versace sirron",
           "artists": [
             "xaviersobased"
@@ -93,7 +106,7 @@
           "duration_ms": 116887
         },
         {
-          "rank": 8,
+          "rank": 9,
           "name": "God Church",
           "artists": [
             "Ricegum"
@@ -105,7 +118,7 @@
           "duration_ms": 150622
         },
         {
-          "rank": 9,
+          "rank": 10,
           "name": "Lovely",
           "artists": [
             "Vishal-Shekhar",
@@ -124,7 +137,7 @@
           "duration_ms": 220714
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "All I Need",
           "artists": [
             "Clams Casino"
@@ -136,7 +149,7 @@
           "duration_ms": 224417
         },
         {
-          "rank": 11,
+          "rank": 12,
           "name": "Thoughts While Incarcerated",
           "artists": [
             "Glokk40Spaz"
@@ -148,143 +161,7 @@
           "duration_ms": 221387
         },
         {
-          "rank": 12,
-          "name": "It's Everyday Bro",
-          "artists": [
-            "Jake Paul",
-            "Team 10"
-          ],
-          "album": "It's Everyday Bro",
-          "image": "https://i.scdn.co/image/ab67616d0000b273eb08a6b3ee4701755624a6ae",
-          "uri": "spotify:track:4l62h4tiuUwn7eD6hxMlVQ",
-          "url": "https://open.spotify.com/track/4l62h4tiuUwn7eD6hxMlVQ",
-          "duration_ms": 217678
-        },
-        {
           "rank": 13,
-          "name": "Feeliinuu",
-          "artists": [
-            "Nettspend"
-          ],
-          "album": "Feeliinuu",
-          "image": "https://i.scdn.co/image/ab67616d0000b273a5f58b96e645316fa1771bd0",
-          "uri": "spotify:track:5Dd1XtIIhxEaQIexX89cgk",
-          "url": "https://open.spotify.com/track/5Dd1XtIIhxEaQIexX89cgk",
-          "duration_ms": 71726
-        },
-        {
-          "rank": 14,
-          "name": "Void",
-          "artists": [
-            "Tevvez"
-          ],
-          "album": "Obsidian",
-          "image": "https://i.scdn.co/image/ab67616d0000b273f4fc6f8ff4d363cd5b1ed43d",
-          "uri": "spotify:track:6Zo3F8D0mYLNvx9wJD9AiR",
-          "url": "https://open.spotify.com/track/6Zo3F8D0mYLNvx9wJD9AiR",
-          "duration_ms": 209040
-        },
-        {
-          "rank": 15,
-          "name": "Suntem Made In Romania",
-          "artists": [
-            "Ionut Cercel"
-          ],
-          "album": "Manele Made in Romania",
-          "image": "https://i.scdn.co/image/ab67616d0000b2732f7e31aba883afa40c943a99",
-          "uri": "spotify:track:6Pm0RAAL6sZw6atimv2eeo",
-          "url": "https://open.spotify.com/track/6Pm0RAAL6sZw6atimv2eeo",
-          "duration_ms": 245382
-        },
-        {
-          "rank": 16,
-          "name": "cachalot - Very Slowed",
-          "artists": [
-            "Lyke"
-          ],
-          "album": "cachalot (Very Slowed)",
-          "image": "https://i.scdn.co/image/ab67616d0000b27333aeab242dbe9c6297dd5410",
-          "uri": "spotify:track:4VHX3urPMRG8puGlSJnJSe",
-          "url": "https://open.spotify.com/track/4VHX3urPMRG8puGlSJnJSe",
-          "duration_ms": 185806
-        },
-        {
-          "rank": 17,
-          "name": "tell me that u love me (slowed)",
-          "artists": [
-            "SUICIDAL-IDOL",
-            "Pröz"
-          ],
-          "album": "tell me that u love me",
-          "image": "https://i.scdn.co/image/ab67616d0000b2736a2bd24668b62e72dfedd22c",
-          "uri": "spotify:track:7GNNYTmPPeGP1xzUdkve7T",
-          "url": "https://open.spotify.com/track/7GNNYTmPPeGP1xzUdkve7T",
-          "duration_ms": 149860
-        },
-        {
-          "rank": 18,
-          "name": "Taswell",
-          "artists": [
-            "C418"
-          ],
-          "album": "Minecraft - Volume Beta",
-          "image": "https://i.scdn.co/image/ab67616d0000b273c918a500a7d16e0cc57bc068",
-          "uri": "spotify:track:5nvrEMlT3kq34aTj8Bk4pk",
-          "url": "https://open.spotify.com/track/5nvrEMlT3kq34aTj8Bk4pk",
-          "duration_ms": 515500
-        },
-        {
-          "rank": 19,
-          "name": "Evil Twins",
-          "artists": [
-            "SugarHill Keem",
-            "Oy Quan"
-          ],
-          "album": "KING OF DRILL",
-          "image": "https://i.scdn.co/image/ab67616d0000b273693242fcb46541d1f52f7d53",
-          "uri": "spotify:track:6fl4RSPPgvc3o7tndxUEK8",
-          "url": "https://open.spotify.com/track/6fl4RSPPgvc3o7tndxUEK8",
-          "duration_ms": 135274
-        },
-        {
-          "rank": 20,
-          "name": "Never Forget You",
-          "artists": [
-            "Zara Larsson",
-            "MNEK"
-          ],
-          "album": "So Good",
-          "image": "https://i.scdn.co/image/ab67616d0000b273b53c29ba99cee67851903feb",
-          "uri": "spotify:track:6hmhG1b4LEyNuashVvuIAo",
-          "url": "https://open.spotify.com/track/6hmhG1b4LEyNuashVvuIAo",
-          "duration_ms": 212574
-        },
-        {
-          "rank": 21,
-          "name": "Copy My Flow",
-          "artists": [
-            "Glokk40Spaz"
-          ],
-          "album": "BABY WHOA",
-          "image": "https://i.scdn.co/image/ab67616d0000b27343dfe2d9d8821cec1f47477d",
-          "uri": "spotify:track:1UK9wQP5oen3z60W0IE63e",
-          "url": "https://open.spotify.com/track/1UK9wQP5oen3z60W0IE63e",
-          "duration_ms": 78393
-        },
-        {
-          "rank": 22,
-          "name": "بسبوس عاشق بسة",
-          "artists": [
-            "المايسترو محمد الشيخ"
-          ],
-          "album": "بسبوس عاشق بسة",
-          "image": "https://i.scdn.co/image/ab67616d0000b2733a35ad5970ae327e09bddd1c",
-          "uri": "spotify:track:35mmlNGSmlbRNSPuS6Xv1L",
-          "url": "https://open.spotify.com/track/35mmlNGSmlbRNSPuS6Xv1L",
-          "duration_ms": 212324
-        },
-        {
-          "rank": 23,
           "name": "shoulder bop",
           "artists": [
             "dolo b z",
@@ -297,7 +174,168 @@
           "duration_ms": 114821
         },
         {
+          "rank": 14,
+          "name": "Feeliinuu",
+          "artists": [
+            "Nettspend"
+          ],
+          "album": "Feeliinuu",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a5f58b96e645316fa1771bd0",
+          "uri": "spotify:track:5Dd1XtIIhxEaQIexX89cgk",
+          "url": "https://open.spotify.com/track/5Dd1XtIIhxEaQIexX89cgk",
+          "duration_ms": 71726
+        },
+        {
+          "rank": 15,
+          "name": "Void",
+          "artists": [
+            "Tevvez"
+          ],
+          "album": "Obsidian",
+          "image": "https://i.scdn.co/image/ab67616d0000b273f4fc6f8ff4d363cd5b1ed43d",
+          "uri": "spotify:track:6Zo3F8D0mYLNvx9wJD9AiR",
+          "url": "https://open.spotify.com/track/6Zo3F8D0mYLNvx9wJD9AiR",
+          "duration_ms": 209040
+        },
+        {
+          "rank": 16,
+          "name": "AirForce",
+          "artists": [
+            "DigDat"
+          ],
+          "album": "AirForce",
+          "image": "https://i.scdn.co/image/ab67616d0000b273cf25768a78e4f45cd677de69",
+          "uri": "spotify:track:2D0HsPTh5euI8XtwKNgj72",
+          "url": "https://open.spotify.com/track/2D0HsPTh5euI8XtwKNgj72",
+          "duration_ms": 221467
+        },
+        {
+          "rank": 17,
+          "name": "cachalot - Very Slowed",
+          "artists": [
+            "Lyke"
+          ],
+          "album": "cachalot (Very Slowed)",
+          "image": "https://i.scdn.co/image/ab67616d0000b27333aeab242dbe9c6297dd5410",
+          "uri": "spotify:track:4VHX3urPMRG8puGlSJnJSe",
+          "url": "https://open.spotify.com/track/4VHX3urPMRG8puGlSJnJSe",
+          "duration_ms": 185806
+        },
+        {
+          "rank": 18,
+          "name": "tell me that u love me (slowed)",
+          "artists": [
+            "SUICIDAL-IDOL",
+            "Pröz"
+          ],
+          "album": "tell me that u love me",
+          "image": "https://i.scdn.co/image/ab67616d0000b2736a2bd24668b62e72dfedd22c",
+          "uri": "spotify:track:7GNNYTmPPeGP1xzUdkve7T",
+          "url": "https://open.spotify.com/track/7GNNYTmPPeGP1xzUdkve7T",
+          "duration_ms": 149860
+        },
+        {
+          "rank": 19,
+          "name": "Taswell",
+          "artists": [
+            "C418"
+          ],
+          "album": "Minecraft - Volume Beta",
+          "image": "https://i.scdn.co/image/ab67616d0000b273c918a500a7d16e0cc57bc068",
+          "uri": "spotify:track:5nvrEMlT3kq34aTj8Bk4pk",
+          "url": "https://open.spotify.com/track/5nvrEMlT3kq34aTj8Bk4pk",
+          "duration_ms": 515500
+        },
+        {
+          "rank": 20,
+          "name": "Suntem Made In Romania",
+          "artists": [
+            "Ionut Cercel"
+          ],
+          "album": "Manele Made in Romania",
+          "image": "https://i.scdn.co/image/ab67616d0000b2732f7e31aba883afa40c943a99",
+          "uri": "spotify:track:6Pm0RAAL6sZw6atimv2eeo",
+          "url": "https://open.spotify.com/track/6Pm0RAAL6sZw6atimv2eeo",
+          "duration_ms": 245382
+        },
+        {
+          "rank": 21,
+          "name": "Evil Twins",
+          "artists": [
+            "SugarHill Keem",
+            "Oy Quan"
+          ],
+          "album": "KING OF DRILL",
+          "image": "https://i.scdn.co/image/ab67616d0000b273693242fcb46541d1f52f7d53",
+          "uri": "spotify:track:6fl4RSPPgvc3o7tndxUEK8",
+          "url": "https://open.spotify.com/track/6fl4RSPPgvc3o7tndxUEK8",
+          "duration_ms": 135274
+        },
+        {
+          "rank": 22,
+          "name": "Never Forget You",
+          "artists": [
+            "Zara Larsson",
+            "MNEK"
+          ],
+          "album": "So Good",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b53c29ba99cee67851903feb",
+          "uri": "spotify:track:6hmhG1b4LEyNuashVvuIAo",
+          "url": "https://open.spotify.com/track/6hmhG1b4LEyNuashVvuIAo",
+          "duration_ms": 212574
+        },
+        {
+          "rank": 23,
+          "name": "Shelter Me",
+          "artists": [
+            "Dart Rayne",
+            "Yura Moonlight",
+            "Cate Kanell"
+          ],
+          "album": "Shelter Me",
+          "image": "https://i.scdn.co/image/ab67616d0000b273cbddc0528e62094567550298",
+          "uri": "spotify:track:19Tg7aUf30PnCKYkFaknM2",
+          "url": "https://open.spotify.com/track/19Tg7aUf30PnCKYkFaknM2",
+          "duration_ms": 236375
+        },
+        {
           "rank": 24,
+          "name": "Copy My Flow",
+          "artists": [
+            "Glokk40Spaz"
+          ],
+          "album": "BABY WHOA",
+          "image": "https://i.scdn.co/image/ab67616d0000b27343dfe2d9d8821cec1f47477d",
+          "uri": "spotify:track:1UK9wQP5oen3z60W0IE63e",
+          "url": "https://open.spotify.com/track/1UK9wQP5oen3z60W0IE63e",
+          "duration_ms": 78393
+        },
+        {
+          "rank": 25,
+          "name": "بسبوس عاشق بسة",
+          "artists": [
+            "المايسترو محمد الشيخ"
+          ],
+          "album": "بسبوس عاشق بسة",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733a35ad5970ae327e09bddd1c",
+          "uri": "spotify:track:35mmlNGSmlbRNSPuS6Xv1L",
+          "url": "https://open.spotify.com/track/35mmlNGSmlbRNSPuS6Xv1L",
+          "duration_ms": 212324
+        },
+        {
+          "rank": 26,
+          "name": "run run run",
+          "artists": [
+            "rebug"
+          ],
+          "album": "run run run",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b4fd149d91338f7d70e192ab",
+          "uri": "spotify:track:3jc5lztSxb84byWpQqrHME",
+          "url": "https://open.spotify.com/track/3jc5lztSxb84byWpQqrHME",
+          "duration_ms": 79464
+        },
+        {
+          "rank": 27,
           "name": "Lovers From The Past",
           "artists": [
             "Mareux"
@@ -309,7 +347,7 @@
           "duration_ms": 199280
         },
         {
-          "rank": 25,
+          "rank": 28,
           "name": "worry - ultra slowed",
           "artists": [
             "LONOWN",
@@ -322,7 +360,7 @@
           "duration_ms": 255591
         },
         {
-          "rank": 26,
+          "rank": 29,
           "name": "I Dont Like You",
           "artists": [
             "Deproved"
@@ -334,7 +372,7 @@
           "duration_ms": 109923
         },
         {
-          "rank": 27,
+          "rank": 30,
           "name": "Hips Don't Lie (feat. Wyclef Jean)",
           "artists": [
             "Shakira",
@@ -347,254 +385,7 @@
           "duration_ms": 220360
         },
         {
-          "rank": 28,
-          "name": "Cruel World",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Ultraviolence (Deluxe)",
-          "image": "https://i.scdn.co/image/ab67616d0000b2731624590458126fc8b8c64c2f",
-          "uri": "spotify:track:6ayKgleoMF26lvU1Z7wVm7",
-          "url": "https://open.spotify.com/track/6ayKgleoMF26lvU1Z7wVm7",
-          "duration_ms": 399083
-        },
-        {
-          "rank": 29,
-          "name": "White Mustang",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Lust For Life",
-          "image": "https://i.scdn.co/image/ab67616d0000b27395e2fd1accb339fa14878190",
-          "uri": "spotify:track:6eygbzyL6hY8jFQTARDuo9",
-          "url": "https://open.spotify.com/track/6eygbzyL6hY8jFQTARDuo9",
-          "duration_ms": 164710
-        },
-        {
-          "rank": 30,
-          "name": "You Know You Like It",
-          "artists": [
-            "DJ Snake",
-            "AlunaGeorge"
-          ],
-          "album": "You Know You Like It",
-          "image": "https://i.scdn.co/image/ab67616d0000b273567a71695181017949f14f99",
-          "uri": "spotify:track:57kR5SniQIbsbVoIjjOUDa",
-          "url": "https://open.spotify.com/track/57kR5SniQIbsbVoIjjOUDa",
-          "duration_ms": 247266
-        },
-        {
           "rank": 31,
-          "name": "Thinking About You (feat. Ayah Marar)",
-          "artists": [
-            "Calvin Harris",
-            "Ayah Marar"
-          ],
-          "album": "18 Months",
-          "image": "https://i.scdn.co/image/ab67616d0000b273dcef905cb144d4867119850b",
-          "uri": "spotify:track:1KtD0xaLAikgIt5tPbteZQ",
-          "url": "https://open.spotify.com/track/1KtD0xaLAikgIt5tPbteZQ",
-          "duration_ms": 247933
-        },
-        {
-          "rank": 32,
-          "name": "Dead Swamp",
-          "artists": [
-            "Sandbox Interactive",
-            "Jonne Valtonen"
-          ],
-          "album": "Albion Online (Original Game Soundtrack)",
-          "image": "https://i.scdn.co/image/ab67616d0000b273f775e2fb507da19aa287c397",
-          "uri": "spotify:track:1QJZKLQNFlmXu4mSOFeQqB",
-          "url": "https://open.spotify.com/track/1QJZKLQNFlmXu4mSOFeQqB",
-          "duration_ms": 116569
-        },
-        {
-          "rank": 33,
-          "name": "Yung Nigga Shit",
-          "artists": [
-            "2wo2imes",
-            "Glokk40Spaz"
-          ],
-          "album": "2wo Glokks",
-          "image": "https://i.scdn.co/image/ab67616d0000b273286e90b01152f1a04d596318",
-          "uri": "spotify:track:1UsARqNRpvwChZb4ZOrF35",
-          "url": "https://open.spotify.com/track/1UsARqNRpvwChZb4ZOrF35",
-          "duration_ms": 135510
-        },
-        {
-          "rank": 34,
-          "name": "trey pound",
-          "artists": [
-            "xaviersobased"
-          ],
-          "album": "Mo Control aka Moken Trol",
-          "image": "https://i.scdn.co/image/ab67616d0000b2733eb02e9e78c0eabdbd58b608",
-          "uri": "spotify:track:2AZAi134GrgQvMwjP4oK46",
-          "url": "https://open.spotify.com/track/2AZAi134GrgQvMwjP4oK46",
-          "duration_ms": 69000
-        },
-        {
-          "rank": 35,
-          "name": "Yooo",
-          "artists": [
-            "Nettspend"
-          ],
-          "album": "Yooo",
-          "image": "https://i.scdn.co/image/ab67616d0000b273b2731e6280c067be6c382069",
-          "uri": "spotify:track:2CKpJ1cTCkb1NOmibAj2kJ",
-          "url": "https://open.spotify.com/track/2CKpJ1cTCkb1NOmibAj2kJ",
-          "duration_ms": 77135
-        },
-        {
-          "rank": 36,
-          "name": "Fuck the Streets",
-          "artists": [
-            "Duwap Kaine"
-          ],
-          "album": "Fuck the Streets",
-          "image": "https://i.scdn.co/image/ab67616d0000b273d3590d7d0847d323895ef8f0",
-          "uri": "spotify:track:3fan2JBBuq1DfaQDlSe1oU",
-          "url": "https://open.spotify.com/track/3fan2JBBuq1DfaQDlSe1oU",
-          "duration_ms": 105299
-        },
-        {
-          "rank": 37,
-          "name": "run run run",
-          "artists": [
-            "rebug"
-          ],
-          "album": "run run run",
-          "image": "https://i.scdn.co/image/ab67616d0000b273b4fd149d91338f7d70e192ab",
-          "uri": "spotify:track:3jc5lztSxb84byWpQqrHME",
-          "url": "https://open.spotify.com/track/3jc5lztSxb84byWpQqrHME",
-          "duration_ms": 79464
-        },
-        {
-          "rank": 38,
-          "name": "Yugoslavskiy Groove - Slowed + Reverb",
-          "artists": [
-            "Xodyl"
-          ],
-          "album": "Yugoslavskiy Groove (Slowed + Reverb)",
-          "image": "https://i.scdn.co/image/ab67616d0000b27393399152c93440efa3468c60",
-          "uri": "spotify:track:43m1AxHLrKA6ALZQM6PJyM",
-          "url": "https://open.spotify.com/track/43m1AxHLrKA6ALZQM6PJyM",
-          "duration_ms": 67200
-        },
-        {
-          "rank": 39,
-          "name": "Diet Mountain Dew",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Born To Die",
-          "image": "https://i.scdn.co/image/ab67616d0000b2736b850da1e1301dba85b08681",
-          "uri": "spotify:track:48SdtsEKujibZPrd6UMfAr",
-          "url": "https://open.spotify.com/track/48SdtsEKujibZPrd6UMfAr",
-          "duration_ms": 222920
-        },
-        {
-          "rank": 40,
-          "name": "Dreams pt. II",
-          "artists": [
-            "Lost Sky",
-            "Sara Skinner"
-          ],
-          "album": "Dreams pt. II",
-          "image": "https://i.scdn.co/image/ab67616d0000b273c664fbbc54d2f066a451459a",
-          "uri": "spotify:track:4cPjdCjNaGEgK0uXvjd7ql",
-          "url": "https://open.spotify.com/track/4cPjdCjNaGEgK0uXvjd7ql",
-          "duration_ms": 215196
-        },
-        {
-          "rank": 41,
-          "name": "Im Inna Band",
-          "artists": [
-            "Glokk40Spaz"
-          ],
-          "album": "Im Inna Band",
-          "image": "https://i.scdn.co/image/ab67616d0000b273e8a0e5596d52361ed1cf3f71",
-          "uri": "spotify:track:4d2EWnxvCGgqQKMsRMmcMZ",
-          "url": "https://open.spotify.com/track/4d2EWnxvCGgqQKMsRMmcMZ",
-          "duration_ms": 194951
-        },
-        {
-          "rank": 42,
-          "name": "Dark Horse",
-          "artists": [
-            "Katy Perry",
-            "Juicy J"
-          ],
-          "album": "PRISM",
-          "image": "https://i.scdn.co/image/ab67616d0000b2731e9a057052d59004caf47e22",
-          "uri": "spotify:track:4jbmgIyjGoXjY01XxatOx6",
-          "url": "https://open.spotify.com/track/4jbmgIyjGoXjY01XxatOx6",
-          "duration_ms": 215672
-        },
-        {
-          "rank": 43,
-          "name": "you broke me first",
-          "artists": [
-            "Tate McRae"
-          ],
-          "album": "TOO YOUNG TO BE SAD",
-          "image": "https://i.scdn.co/image/ab67616d0000b2737e2764c2192137c81a9e2cab",
-          "uri": "spotify:track:4l0RmWt52FxpVxMNni6i63",
-          "url": "https://open.spotify.com/track/4l0RmWt52FxpVxMNni6i63",
-          "duration_ms": 170234
-        },
-        {
-          "rank": 44,
-          "name": "satanic",
-          "artists": [
-            "xaviersobased"
-          ],
-          "album": "install",
-          "image": "https://i.scdn.co/image/ab67616d0000b273f992ead5ae4ab2f9e71721b5",
-          "uri": "spotify:track:5UkaaXK9Peo7WBZ3ckq1sk",
-          "url": "https://open.spotify.com/track/5UkaaXK9Peo7WBZ3ckq1sk",
-          "duration_ms": 68623
-        },
-        {
-          "rank": 45,
-          "name": "Demons",
-          "artists": [
-            "Imagine Dragons"
-          ],
-          "album": "Night Visions",
-          "image": "https://i.scdn.co/image/ab67616d0000b273407bd04707c463bbb3410737",
-          "uri": "spotify:track:5qaEfEh1AtSdrdrByCP7qR",
-          "url": "https://open.spotify.com/track/5qaEfEh1AtSdrdrByCP7qR",
-          "duration_ms": 177506
-        },
-        {
-          "rank": 46,
-          "name": "glamur)",
-          "artists": [
-            "DJ ZUP RAlii"
-          ],
-          "album": "glamur)",
-          "image": "https://i.scdn.co/image/ab67616d0000b273675b8dd278fe49259047a21a",
-          "uri": "spotify:track:5s7jljp5h524f4DOCkRoRl",
-          "url": "https://open.spotify.com/track/5s7jljp5h524f4DOCkRoRl",
-          "duration_ms": 90500
-        },
-        {
-          "rank": 47,
-          "name": "Massive X Touch Me",
-          "artists": [
-            "NovaX",
-            "Sevven"
-          ],
-          "album": "Massive X Touch Me",
-          "image": "https://i.scdn.co/image/ab67616d0000b273ccb850bd20e08b23ac40027f",
-          "uri": "spotify:track:5zIG9VMfmWbFWWF1CqeywA",
-          "url": "https://open.spotify.com/track/5zIG9VMfmWbFWWF1CqeywA",
-          "duration_ms": 174160
-        },
-        {
-          "rank": 48,
           "name": "Nothing Here But Goodbye - Radio Edit",
           "artists": [
             "Radion6",
@@ -607,30 +398,238 @@
           "duration_ms": 211022
         },
         {
-          "rank": 49,
-          "name": "No Time",
+          "rank": 32,
+          "name": "Cruel World",
           "artists": [
-            "Tevvez"
+            "Lana Del Rey"
           ],
-          "album": "Aesthetic Dream",
-          "image": "https://i.scdn.co/image/ab67616d0000b273163a6ced037c924c0103ca0f",
-          "uri": "spotify:track:6Tuf7adcI5jSp30ebtT65W",
-          "url": "https://open.spotify.com/track/6Tuf7adcI5jSp30ebtT65W",
-          "duration_ms": 111412
+          "album": "Ultraviolence (Deluxe)",
+          "image": "https://i.scdn.co/image/ab67616d0000b2731624590458126fc8b8c64c2f",
+          "uri": "spotify:track:6ayKgleoMF26lvU1Z7wVm7",
+          "url": "https://open.spotify.com/track/6ayKgleoMF26lvU1Z7wVm7",
+          "duration_ms": 399083
+        },
+        {
+          "rank": 33,
+          "name": "White Mustang",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Lust For Life",
+          "image": "https://i.scdn.co/image/ab67616d0000b27395e2fd1accb339fa14878190",
+          "uri": "spotify:track:6eygbzyL6hY8jFQTARDuo9",
+          "url": "https://open.spotify.com/track/6eygbzyL6hY8jFQTARDuo9",
+          "duration_ms": 164710
+        },
+        {
+          "rank": 34,
+          "name": "You Know You Like It",
+          "artists": [
+            "DJ Snake",
+            "AlunaGeorge"
+          ],
+          "album": "You Know You Like It",
+          "image": "https://i.scdn.co/image/ab67616d0000b273567a71695181017949f14f99",
+          "uri": "spotify:track:57kR5SniQIbsbVoIjjOUDa",
+          "url": "https://open.spotify.com/track/57kR5SniQIbsbVoIjjOUDa",
+          "duration_ms": 247266
+        },
+        {
+          "rank": 35,
+          "name": "Thinking About You (feat. Ayah Marar)",
+          "artists": [
+            "Calvin Harris",
+            "Ayah Marar"
+          ],
+          "album": "18 Months",
+          "image": "https://i.scdn.co/image/ab67616d0000b273dcef905cb144d4867119850b",
+          "uri": "spotify:track:1KtD0xaLAikgIt5tPbteZQ",
+          "url": "https://open.spotify.com/track/1KtD0xaLAikgIt5tPbteZQ",
+          "duration_ms": 247933
+        },
+        {
+          "rank": 36,
+          "name": "Dead Swamp",
+          "artists": [
+            "Sandbox Interactive",
+            "Jonne Valtonen"
+          ],
+          "album": "Albion Online (Original Game Soundtrack)",
+          "image": "https://i.scdn.co/image/ab67616d0000b273f775e2fb507da19aa287c397",
+          "uri": "spotify:track:1QJZKLQNFlmXu4mSOFeQqB",
+          "url": "https://open.spotify.com/track/1QJZKLQNFlmXu4mSOFeQqB",
+          "duration_ms": 116569
+        },
+        {
+          "rank": 37,
+          "name": "Yung Nigga Shit",
+          "artists": [
+            "2wo2imes",
+            "Glokk40Spaz"
+          ],
+          "album": "2wo Glokks",
+          "image": "https://i.scdn.co/image/ab67616d0000b273286e90b01152f1a04d596318",
+          "uri": "spotify:track:1UsARqNRpvwChZb4ZOrF35",
+          "url": "https://open.spotify.com/track/1UsARqNRpvwChZb4ZOrF35",
+          "duration_ms": 135510
+        },
+        {
+          "rank": 38,
+          "name": "trey pound",
+          "artists": [
+            "xaviersobased"
+          ],
+          "album": "Mo Control aka Moken Trol",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733eb02e9e78c0eabdbd58b608",
+          "uri": "spotify:track:2AZAi134GrgQvMwjP4oK46",
+          "url": "https://open.spotify.com/track/2AZAi134GrgQvMwjP4oK46",
+          "duration_ms": 69000
+        },
+        {
+          "rank": 39,
+          "name": "Yooo",
+          "artists": [
+            "Nettspend"
+          ],
+          "album": "Yooo",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b2731e6280c067be6c382069",
+          "uri": "spotify:track:2CKpJ1cTCkb1NOmibAj2kJ",
+          "url": "https://open.spotify.com/track/2CKpJ1cTCkb1NOmibAj2kJ",
+          "duration_ms": 77135
+        },
+        {
+          "rank": 40,
+          "name": "Something In The Way - Remastered",
+          "artists": [
+            "Nirvana"
+          ],
+          "album": "Nevermind (30th Anniversary Super Deluxe)",
+          "image": "https://i.scdn.co/image/ab67616d0000b273444f118a9126af9e1483dcc0",
+          "uri": "spotify:track:2WL6GQzPuK9Nrpy9XwNEbz",
+          "url": "https://open.spotify.com/track/2WL6GQzPuK9Nrpy9XwNEbz",
+          "duration_ms": 232203
+        },
+        {
+          "rank": 41,
+          "name": "Fuck the Streets",
+          "artists": [
+            "Duwap Kaine"
+          ],
+          "album": "Fuck the Streets",
+          "image": "https://i.scdn.co/image/ab67616d0000b273d3590d7d0847d323895ef8f0",
+          "uri": "spotify:track:3fan2JBBuq1DfaQDlSe1oU",
+          "url": "https://open.spotify.com/track/3fan2JBBuq1DfaQDlSe1oU",
+          "duration_ms": 105299
+        },
+        {
+          "rank": 42,
+          "name": "Yugoslavskiy Groove - Slowed + Reverb",
+          "artists": [
+            "Xodyl"
+          ],
+          "album": "Yugoslavskiy Groove (Slowed + Reverb)",
+          "image": "https://i.scdn.co/image/ab67616d0000b27393399152c93440efa3468c60",
+          "uri": "spotify:track:43m1AxHLrKA6ALZQM6PJyM",
+          "url": "https://open.spotify.com/track/43m1AxHLrKA6ALZQM6PJyM",
+          "duration_ms": 67200
+        },
+        {
+          "rank": 43,
+          "name": "Diet Mountain Dew",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Born To Die",
+          "image": "https://i.scdn.co/image/ab67616d0000b2736b850da1e1301dba85b08681",
+          "uri": "spotify:track:48SdtsEKujibZPrd6UMfAr",
+          "url": "https://open.spotify.com/track/48SdtsEKujibZPrd6UMfAr",
+          "duration_ms": 222920
+        },
+        {
+          "rank": 44,
+          "name": "Dreams pt. II",
+          "artists": [
+            "Lost Sky",
+            "Sara Skinner"
+          ],
+          "album": "Dreams pt. II",
+          "image": "https://i.scdn.co/image/ab67616d0000b273c664fbbc54d2f066a451459a",
+          "uri": "spotify:track:4cPjdCjNaGEgK0uXvjd7ql",
+          "url": "https://open.spotify.com/track/4cPjdCjNaGEgK0uXvjd7ql",
+          "duration_ms": 215196
+        },
+        {
+          "rank": 45,
+          "name": "Im Inna Band",
+          "artists": [
+            "Glokk40Spaz"
+          ],
+          "album": "Im Inna Band",
+          "image": "https://i.scdn.co/image/ab67616d0000b273e8a0e5596d52361ed1cf3f71",
+          "uri": "spotify:track:4d2EWnxvCGgqQKMsRMmcMZ",
+          "url": "https://open.spotify.com/track/4d2EWnxvCGgqQKMsRMmcMZ",
+          "duration_ms": 194951
+        },
+        {
+          "rank": 46,
+          "name": "Dark Horse",
+          "artists": [
+            "Katy Perry",
+            "Juicy J"
+          ],
+          "album": "PRISM",
+          "image": "https://i.scdn.co/image/ab67616d0000b2731e9a057052d59004caf47e22",
+          "uri": "spotify:track:4jbmgIyjGoXjY01XxatOx6",
+          "url": "https://open.spotify.com/track/4jbmgIyjGoXjY01XxatOx6",
+          "duration_ms": 215672
+        },
+        {
+          "rank": 47,
+          "name": "you broke me first",
+          "artists": [
+            "Tate McRae"
+          ],
+          "album": "TOO YOUNG TO BE SAD",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737e2764c2192137c81a9e2cab",
+          "uri": "spotify:track:4l0RmWt52FxpVxMNni6i63",
+          "url": "https://open.spotify.com/track/4l0RmWt52FxpVxMNni6i63",
+          "duration_ms": 170234
+        },
+        {
+          "rank": 48,
+          "name": "ecstacy - super slowed",
+          "artists": [
+            "SUICIDAL-IDOL"
+          ],
+          "album": "ecstacy (super slowed)",
+          "image": "https://i.scdn.co/image/ab67616d0000b27345b423aa287b0483e9468666",
+          "uri": "spotify:track:4piafr7YSZHYgPvH4n4NeE",
+          "url": "https://open.spotify.com/track/4piafr7YSZHYgPvH4n4NeE",
+          "duration_ms": 136348
+        },
+        {
+          "rank": 49,
+          "name": "satanic",
+          "artists": [
+            "xaviersobased"
+          ],
+          "album": "install",
+          "image": "https://i.scdn.co/image/ab67616d0000b273f992ead5ae4ab2f9e71721b5",
+          "uri": "spotify:track:5UkaaXK9Peo7WBZ3ckq1sk",
+          "url": "https://open.spotify.com/track/5UkaaXK9Peo7WBZ3ckq1sk",
+          "duration_ms": 68623
         },
         {
           "rank": 50,
-          "name": "Sheila Ki Jawani",
+          "name": "Demons",
           "artists": [
-            "Vishal-Shekhar",
-            "Sunidhi Chauhan",
-            "Vishal Dadlani"
+            "Imagine Dragons"
           ],
-          "album": "Tees Maar Khan",
-          "image": "https://i.scdn.co/image/ab67616d0000b273e161b7d9548d5cb40af46639",
-          "uri": "spotify:track:6VbmeIWTbNHM5uqoW7GTE4",
-          "url": "https://open.spotify.com/track/6VbmeIWTbNHM5uqoW7GTE4",
-          "duration_ms": 281707
+          "album": "Night Visions",
+          "image": "https://i.scdn.co/image/ab67616d0000b273407bd04707c463bbb3410737",
+          "uri": "spotify:track:5qaEfEh1AtSdrdrByCP7qR",
+          "url": "https://open.spotify.com/track/5qaEfEh1AtSdrdrByCP7qR",
+          "duration_ms": 177506
         }
       ],
       "artists": [
@@ -1149,6 +1148,18 @@
         },
         {
           "rank": 30,
+          "name": "run run run",
+          "artists": [
+            "rebug"
+          ],
+          "album": "run run run",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b4fd149d91338f7d70e192ab",
+          "uri": "spotify:track:3jc5lztSxb84byWpQqrHME",
+          "url": "https://open.spotify.com/track/3jc5lztSxb84byWpQqrHME",
+          "duration_ms": 79464
+        },
+        {
+          "rank": 31,
           "name": "ICH VERACHTE (HARDTEKK) - Slowed & Reverb",
           "artists": [
             "ASCEND",
@@ -1161,191 +1172,7 @@
           "duration_ms": 164985
         },
         {
-          "rank": 31,
-          "name": "i love u. (ultra slowed)",
-          "artists": [
-            "wiv"
-          ],
-          "album": "quiet disappearance",
-          "image": "https://i.scdn.co/image/ab67616d0000b273380729fcfd3689a70730f40a",
-          "uri": "spotify:track:2NUqjbsDUwEFM6TyqN0moy",
-          "url": "https://open.spotify.com/track/2NUqjbsDUwEFM6TyqN0moy",
-          "duration_ms": 170008
-        },
-        {
           "rank": 32,
-          "name": "Turu R9 - Ultra Slowed Remake",
-          "artists": [
-            "DJ Ikeraus",
-            "DJ JUN01",
-            "0to8"
-          ],
-          "album": "Turu R9 (Ultra Slowed Remake)",
-          "image": "https://i.scdn.co/image/ab67616d0000b273a3f46026ebf13977987f536d",
-          "uri": "spotify:track:1D3bxUyyXvJtQFzGVgVpgt",
-          "url": "https://open.spotify.com/track/1D3bxUyyXvJtQFzGVgVpgt",
-          "duration_ms": 133690
-        },
-        {
-          "rank": 33,
-          "name": "Yugoslavskiy Groove - Slowed + Reverb",
-          "artists": [
-            "Xodyl"
-          ],
-          "album": "Yugoslavskiy Groove (Slowed + Reverb)",
-          "image": "https://i.scdn.co/image/ab67616d0000b27393399152c93440efa3468c60",
-          "uri": "spotify:track:43m1AxHLrKA6ALZQM6PJyM",
-          "url": "https://open.spotify.com/track/43m1AxHLrKA6ALZQM6PJyM",
-          "duration_ms": 67200
-        },
-        {
-          "rank": 34,
-          "name": "I Don't Care",
-          "artists": [
-            "VIOLENT VIRA"
-          ],
-          "album": "I Don't Care",
-          "image": "https://i.scdn.co/image/ab67616d0000b273ee4633de5a5cc7742134139d",
-          "uri": "spotify:track:1OY9W4ZohLPBVqkNmEUNGH",
-          "url": "https://open.spotify.com/track/1OY9W4ZohLPBVqkNmEUNGH",
-          "duration_ms": 181028
-        },
-        {
-          "rank": 35,
-          "name": "Lost at Sea",
-          "artists": [
-            "Rob Grant",
-            "Lana Del Rey"
-          ],
-          "album": "Lost At Sea",
-          "image": "https://i.scdn.co/image/ab67616d0000b273fc406017b6abd3c1d2eaf284",
-          "uri": "spotify:track:0XiEn429suWEQ6Ph5SWnar",
-          "url": "https://open.spotify.com/track/0XiEn429suWEQ6Ph5SWnar",
-          "duration_ms": 187906
-        },
-        {
-          "rank": 36,
-          "name": "run run run",
-          "artists": [
-            "rebug"
-          ],
-          "album": "run run run",
-          "image": "https://i.scdn.co/image/ab67616d0000b273b4fd149d91338f7d70e192ab",
-          "uri": "spotify:track:3jc5lztSxb84byWpQqrHME",
-          "url": "https://open.spotify.com/track/3jc5lztSxb84byWpQqrHME",
-          "duration_ms": 79464
-        },
-        {
-          "rank": 37,
-          "name": "Feeliinuu",
-          "artists": [
-            "Nettspend"
-          ],
-          "album": "Feeliinuu",
-          "image": "https://i.scdn.co/image/ab67616d0000b273a5f58b96e645316fa1771bd0",
-          "uri": "spotify:track:5Dd1XtIIhxEaQIexX89cgk",
-          "url": "https://open.spotify.com/track/5Dd1XtIIhxEaQIexX89cgk",
-          "duration_ms": 71726
-        },
-        {
-          "rank": 38,
-          "name": "National Anthem",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Born To Die (Deluxe Version)",
-          "image": "https://i.scdn.co/image/ab67616d0000b273959280fee07d485cb5b56fe7",
-          "uri": "spotify:track:4YQEdFq6g95OrdksihaMgZ",
-          "url": "https://open.spotify.com/track/4YQEdFq6g95OrdksihaMgZ",
-          "duration_ms": 230533
-        },
-        {
-          "rank": 39,
-          "name": "Sadeness - Pt. 1 / Radio Edit",
-          "artists": [
-            "Enigma"
-          ],
-          "album": "Sadeness (Part I)",
-          "image": "https://i.scdn.co/image/ab67616d0000b2738ecd2e9619134710147344ed",
-          "uri": "spotify:track:3MVm36ouM56jbP5rORxbVy",
-          "url": "https://open.spotify.com/track/3MVm36ouM56jbP5rORxbVy",
-          "duration_ms": 260400
-        },
-        {
-          "rank": 40,
-          "name": "Wildest Dreams",
-          "artists": [
-            "Taylor Swift"
-          ],
-          "album": "1989",
-          "image": "https://i.scdn.co/image/ab67616d0000b273b7e976d2b35c767f9012cb72",
-          "uri": "spotify:track:3fVnlF4pGqWI9flVENcT28",
-          "url": "https://open.spotify.com/track/3fVnlF4pGqWI9flVENcT28",
-          "duration_ms": 220440
-        },
-        {
-          "rank": 41,
-          "name": "Im Inna Band",
-          "artists": [
-            "Glokk40Spaz"
-          ],
-          "album": "Im Inna Band",
-          "image": "https://i.scdn.co/image/ab67616d0000b273e8a0e5596d52361ed1cf3f71",
-          "uri": "spotify:track:4d2EWnxvCGgqQKMsRMmcMZ",
-          "url": "https://open.spotify.com/track/4d2EWnxvCGgqQKMsRMmcMZ",
-          "duration_ms": 194951
-        },
-        {
-          "rank": 42,
-          "name": "Idea 22 - Slowed + Reverb",
-          "artists": [
-            "Gibran Alcocer"
-          ],
-          "album": "Idea 22 (Remixes)",
-          "image": "https://i.scdn.co/image/ab67616d0000b2736c6865033641a27f882fc627",
-          "uri": "spotify:track:7A4Vo39I9jTC8adK43ZE5W",
-          "url": "https://open.spotify.com/track/7A4Vo39I9jTC8adK43ZE5W",
-          "duration_ms": 178800
-        },
-        {
-          "rank": 43,
-          "name": "GoOd Night",
-          "artists": [
-            "Nettspend"
-          ],
-          "album": "GoOd Night",
-          "image": "https://i.scdn.co/image/ab67616d0000b2733f097b76b7863aebe0922922",
-          "uri": "spotify:track:1AttxNFIuVzN5N5xYClWYJ",
-          "url": "https://open.spotify.com/track/1AttxNFIuVzN5N5xYClWYJ",
-          "duration_ms": 109244
-        },
-        {
-          "rank": 44,
-          "name": "IN THE H3ART #HARDSTYLE - slowed",
-          "artists": [
-            "AD0RKEN",
-            "wintr"
-          ],
-          "album": "IN THE H3ART #HARDSTYLE",
-          "image": "https://i.scdn.co/image/ab67616d0000b2730a788704826cfe1e2d05566a",
-          "uri": "spotify:track:4lTAzBnaUjRp9g8tdeDOui",
-          "url": "https://open.spotify.com/track/4lTAzBnaUjRp9g8tdeDOui",
-          "duration_ms": 75880
-        },
-        {
-          "rank": 45,
-          "name": "Team",
-          "artists": [
-            "Lorde"
-          ],
-          "album": "Pure Heroine",
-          "image": "https://i.scdn.co/image/ab67616d0000b273e19c63f62581ab73a6589382",
-          "uri": "spotify:track:2EA3zDCZYf3pKCCaOSP95r",
-          "url": "https://open.spotify.com/track/2EA3zDCZYf3pKCCaOSP95r",
-          "duration_ms": 193058
-        },
-        {
-          "rank": 46,
           "name": "Shelter Me",
           "artists": [
             "Dart Rayne",
@@ -1359,7 +1186,192 @@
           "duration_ms": 236375
         },
         {
+          "rank": 33,
+          "name": "i love u. (ultra slowed)",
+          "artists": [
+            "wiv"
+          ],
+          "album": "quiet disappearance",
+          "image": "https://i.scdn.co/image/ab67616d0000b273380729fcfd3689a70730f40a",
+          "uri": "spotify:track:2NUqjbsDUwEFM6TyqN0moy",
+          "url": "https://open.spotify.com/track/2NUqjbsDUwEFM6TyqN0moy",
+          "duration_ms": 170008
+        },
+        {
+          "rank": 34,
+          "name": "Turu R9 - Ultra Slowed Remake",
+          "artists": [
+            "DJ Ikeraus",
+            "DJ JUN01",
+            "0to8"
+          ],
+          "album": "Turu R9 (Ultra Slowed Remake)",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a3f46026ebf13977987f536d",
+          "uri": "spotify:track:1D3bxUyyXvJtQFzGVgVpgt",
+          "url": "https://open.spotify.com/track/1D3bxUyyXvJtQFzGVgVpgt",
+          "duration_ms": 133690
+        },
+        {
+          "rank": 35,
+          "name": "Yugoslavskiy Groove - Slowed + Reverb",
+          "artists": [
+            "Xodyl"
+          ],
+          "album": "Yugoslavskiy Groove (Slowed + Reverb)",
+          "image": "https://i.scdn.co/image/ab67616d0000b27393399152c93440efa3468c60",
+          "uri": "spotify:track:43m1AxHLrKA6ALZQM6PJyM",
+          "url": "https://open.spotify.com/track/43m1AxHLrKA6ALZQM6PJyM",
+          "duration_ms": 67200
+        },
+        {
+          "rank": 36,
+          "name": "I Don't Care",
+          "artists": [
+            "VIOLENT VIRA"
+          ],
+          "album": "I Don't Care",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ee4633de5a5cc7742134139d",
+          "uri": "spotify:track:1OY9W4ZohLPBVqkNmEUNGH",
+          "url": "https://open.spotify.com/track/1OY9W4ZohLPBVqkNmEUNGH",
+          "duration_ms": 181028
+        },
+        {
+          "rank": 37,
+          "name": "Lost at Sea",
+          "artists": [
+            "Rob Grant",
+            "Lana Del Rey"
+          ],
+          "album": "Lost At Sea",
+          "image": "https://i.scdn.co/image/ab67616d0000b273fc406017b6abd3c1d2eaf284",
+          "uri": "spotify:track:0XiEn429suWEQ6Ph5SWnar",
+          "url": "https://open.spotify.com/track/0XiEn429suWEQ6Ph5SWnar",
+          "duration_ms": 187906
+        },
+        {
+          "rank": 38,
+          "name": "Feeliinuu",
+          "artists": [
+            "Nettspend"
+          ],
+          "album": "Feeliinuu",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a5f58b96e645316fa1771bd0",
+          "uri": "spotify:track:5Dd1XtIIhxEaQIexX89cgk",
+          "url": "https://open.spotify.com/track/5Dd1XtIIhxEaQIexX89cgk",
+          "duration_ms": 71726
+        },
+        {
+          "rank": 39,
+          "name": "National Anthem",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Born To Die (Deluxe Version)",
+          "image": "https://i.scdn.co/image/ab67616d0000b273959280fee07d485cb5b56fe7",
+          "uri": "spotify:track:4YQEdFq6g95OrdksihaMgZ",
+          "url": "https://open.spotify.com/track/4YQEdFq6g95OrdksihaMgZ",
+          "duration_ms": 230533
+        },
+        {
+          "rank": 40,
+          "name": "Sadeness - Pt. 1 / Radio Edit",
+          "artists": [
+            "Enigma"
+          ],
+          "album": "Sadeness (Part I)",
+          "image": "https://i.scdn.co/image/ab67616d0000b2738ecd2e9619134710147344ed",
+          "uri": "spotify:track:3MVm36ouM56jbP5rORxbVy",
+          "url": "https://open.spotify.com/track/3MVm36ouM56jbP5rORxbVy",
+          "duration_ms": 260400
+        },
+        {
+          "rank": 41,
+          "name": "Wildest Dreams",
+          "artists": [
+            "Taylor Swift"
+          ],
+          "album": "1989",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b7e976d2b35c767f9012cb72",
+          "uri": "spotify:track:3fVnlF4pGqWI9flVENcT28",
+          "url": "https://open.spotify.com/track/3fVnlF4pGqWI9flVENcT28",
+          "duration_ms": 220440
+        },
+        {
+          "rank": 42,
+          "name": "Im Inna Band",
+          "artists": [
+            "Glokk40Spaz"
+          ],
+          "album": "Im Inna Band",
+          "image": "https://i.scdn.co/image/ab67616d0000b273e8a0e5596d52361ed1cf3f71",
+          "uri": "spotify:track:4d2EWnxvCGgqQKMsRMmcMZ",
+          "url": "https://open.spotify.com/track/4d2EWnxvCGgqQKMsRMmcMZ",
+          "duration_ms": 194951
+        },
+        {
+          "rank": 43,
+          "name": "Idea 22 - Slowed + Reverb",
+          "artists": [
+            "Gibran Alcocer"
+          ],
+          "album": "Idea 22 (Remixes)",
+          "image": "https://i.scdn.co/image/ab67616d0000b2736c6865033641a27f882fc627",
+          "uri": "spotify:track:7A4Vo39I9jTC8adK43ZE5W",
+          "url": "https://open.spotify.com/track/7A4Vo39I9jTC8adK43ZE5W",
+          "duration_ms": 178800
+        },
+        {
+          "rank": 44,
+          "name": "GoOd Night",
+          "artists": [
+            "Nettspend"
+          ],
+          "album": "GoOd Night",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733f097b76b7863aebe0922922",
+          "uri": "spotify:track:1AttxNFIuVzN5N5xYClWYJ",
+          "url": "https://open.spotify.com/track/1AttxNFIuVzN5N5xYClWYJ",
+          "duration_ms": 109244
+        },
+        {
+          "rank": 45,
+          "name": "IN THE H3ART #HARDSTYLE - slowed",
+          "artists": [
+            "AD0RKEN",
+            "wintr"
+          ],
+          "album": "IN THE H3ART #HARDSTYLE",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a788704826cfe1e2d05566a",
+          "uri": "spotify:track:4lTAzBnaUjRp9g8tdeDOui",
+          "url": "https://open.spotify.com/track/4lTAzBnaUjRp9g8tdeDOui",
+          "duration_ms": 75880
+        },
+        {
+          "rank": 46,
+          "name": "shoulder bop",
+          "artists": [
+            "dolo b z",
+            "fckkay"
+          ],
+          "album": "shoulder bop",
+          "image": "https://i.scdn.co/image/ab67616d0000b2734f381c6f49014077ae06bbde",
+          "uri": "spotify:track:5mBwmQZNvctjxgcpwxNrcg",
+          "url": "https://open.spotify.com/track/5mBwmQZNvctjxgcpwxNrcg",
+          "duration_ms": 114821
+        },
+        {
           "rank": 47,
+          "name": "Team",
+          "artists": [
+            "Lorde"
+          ],
+          "album": "Pure Heroine",
+          "image": "https://i.scdn.co/image/ab67616d0000b273e19c63f62581ab73a6589382",
+          "uri": "spotify:track:2EA3zDCZYf3pKCCaOSP95r",
+          "url": "https://open.spotify.com/track/2EA3zDCZYf3pKCCaOSP95r",
+          "duration_ms": 193058
+        },
+        {
+          "rank": 48,
           "name": "Down Under",
           "artists": [
             "Men At Work"
@@ -1371,7 +1383,7 @@
           "duration_ms": 225706
         },
         {
-          "rank": 48,
+          "rank": 49,
           "name": "Frick Da Police",
           "artists": [
             "Ricegum"
@@ -1383,7 +1395,7 @@
           "duration_ms": 127058
         },
         {
-          "rank": 49,
+          "rank": 50,
           "name": "Baby Doll",
           "artists": [
             "Meet Bros Anjjan",
@@ -1394,18 +1406,6 @@
           "uri": "spotify:track:5c3mUtkS8FvumKaVkcpB0H",
           "url": "https://open.spotify.com/track/5c3mUtkS8FvumKaVkcpB0H",
           "duration_ms": 213887
-        },
-        {
-          "rank": 50,
-          "name": "От Этого Больно",
-          "artists": [
-            "Танккк"
-          ],
-          "album": "От Этого Больно",
-          "image": "https://i.scdn.co/image/ab67616d0000b2734f1843a7e01a41fdf5fa414b",
-          "uri": "spotify:track:6NWYNr6P7uqkeo8GC5VZ09",
-          "url": "https://open.spotify.com/track/6NWYNr6P7uqkeo8GC5VZ09",
-          "duration_ms": 140287
         }
       ],
       "artists": [
@@ -1547,6 +1547,14 @@
         },
         {
           "rank": 18,
+          "name": "Lady Gaga",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebaadc18cac8d48124357c38e6",
+          "genres": [],
+          "uri": "spotify:artist:1HY2Jd0NmPuamShAr6KMms",
+          "url": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+        },
+        {
+          "rank": 19,
           "name": "Tevvez",
           "image": "https://i.scdn.co/image/ab6761610000e5eb203b3c4b6017146c6ceae2c3",
           "genres": [],
@@ -1554,20 +1562,12 @@
           "url": "https://open.spotify.com/artist/3ZaPFQ05J5qSM5I3Smbp44"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "Ricegum",
           "image": "https://i.scdn.co/image/ab6761610000e5eb08aff4aa86fd1c47cf877176",
           "genres": [],
           "uri": "spotify:artist:5RQqbE8uh2NwotXk6wvYa6",
           "url": "https://open.spotify.com/artist/5RQqbE8uh2NwotXk6wvYa6"
-        },
-        {
-          "rank": 20,
-          "name": "Lady Gaga",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebaadc18cac8d48124357c38e6",
-          "genres": [],
-          "uri": "spotify:artist:1HY2Jd0NmPuamShAr6KMms",
-          "url": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
         },
         {
           "rank": 21,
@@ -1699,19 +1699,19 @@
         },
         {
           "rank": 37,
-          "name": "Drake",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
-          "genres": [],
-          "uri": "spotify:artist:3TVXtAsR1Inumwj472S9r4",
-          "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
-        },
-        {
-          "rank": 38,
           "name": "Metallica",
           "image": "https://i.scdn.co/image/ab6761610000e5eb69ca98dd3083f1082d740e44",
           "genres": [],
           "uri": "spotify:artist:2ye2Wgw4gimLv2eAKyk1NB",
           "url": "https://open.spotify.com/artist/2ye2Wgw4gimLv2eAKyk1NB"
+        },
+        {
+          "rank": 38,
+          "name": "Drake",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
+          "genres": [],
+          "uri": "spotify:artist:3TVXtAsR1Inumwj472S9r4",
+          "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
         },
         {
           "rank": 39,
@@ -2620,6 +2620,14 @@
         },
         {
           "rank": 25,
+          "name": "Lady Gaga",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebaadc18cac8d48124357c38e6",
+          "genres": [],
+          "uri": "spotify:artist:1HY2Jd0NmPuamShAr6KMms",
+          "url": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+        },
+        {
+          "rank": 26,
           "name": "fakemink",
           "image": "https://i.scdn.co/image/ab6761610000e5ebfea7ad1b3bc4a7f94234bd1c",
           "genres": [],
@@ -2627,20 +2635,12 @@
           "url": "https://open.spotify.com/artist/0qc4BFxcwRFZfevTck4fOi"
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "Tevvez",
           "image": "https://i.scdn.co/image/ab6761610000e5eb203b3c4b6017146c6ceae2c3",
           "genres": [],
           "uri": "spotify:artist:3ZaPFQ05J5qSM5I3Smbp44",
           "url": "https://open.spotify.com/artist/3ZaPFQ05J5qSM5I3Smbp44"
-        },
-        {
-          "rank": 27,
-          "name": "Lady Gaga",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebaadc18cac8d48124357c38e6",
-          "genres": [],
-          "uri": "spotify:artist:1HY2Jd0NmPuamShAr6KMms",
-          "url": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
         },
         {
           "rank": 28,
