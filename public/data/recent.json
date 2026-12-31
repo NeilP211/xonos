@@ -1,200 +1,6 @@
 {
-  "updated_at": "2026-12-31T13:53:55.666Z",
+  "updated_at": "2026-12-31T21:11:38.259Z",
   "plays": [
-    {
-      "played_at": "2026-07-23T13:52:40.976Z",
-      "name": "did i tell u that i miss u - slowed",
-      "artists": [
-        "adore"
-      ],
-      "album": "did i tell u that i miss u",
-      "image": "https://i.scdn.co/image/ab67616d0000b27337b9c1d008fe46d755cbcd3c",
-      "uri": "spotify:track:5A619AfuoWdjHA2QFijXjv",
-      "duration_ms": 137854
-    },
-    {
-      "played_at": "2026-07-23T13:55:53.413Z",
-      "name": "Untitled #13 (Super Slowed)",
-      "artists": [
-        "glwzbll"
-      ],
-      "album": "Untitled #13 (Super Slowed)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d30e3aa73964a66295aa5d47",
-      "uri": "spotify:track:3fC7BKJN66Tyq44x6Try2R",
-      "duration_ms": 192000
-    },
-    {
-      "played_at": "2026-07-23T13:56:17.308Z",
-      "name": "help_urself - slowed",
-      "artists": [
-        "Ezekiel"
-      ],
-      "album": "help_urself (Alternates)",
-      "image": "https://i.scdn.co/image/ab67616d0000b27307a64bb7dda36a5fdc516888",
-      "uri": "spotify:track:6ivAviar2zmiKrQ397I4rG",
-      "duration_ms": 151431
-    },
-    {
-      "played_at": "2026-07-23T15:26:27.311Z",
-      "name": "help_urself - slowed",
-      "artists": [
-        "Ezekiel"
-      ],
-      "album": "help_urself (Alternates)",
-      "image": "https://i.scdn.co/image/ab67616d0000b27307a64bb7dda36a5fdc516888",
-      "uri": "spotify:track:6ivAviar2zmiKrQ397I4rG",
-      "duration_ms": 151431
-    },
-    {
-      "played_at": "2026-07-23T17:09:20.148Z",
-      "name": "Sun Down, I'm Up - Slowed & Reverb",
-      "artists": [
-        "Lil Yawh",
-        "Cryjng"
-      ],
-      "album": "Sun Down, I'm Up (Slowed & Reverb)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273597c3ad10aad67e53eaf3a78",
-      "uri": "spotify:track:59MpDEHZHoGWmi88jLVOBp",
-      "duration_ms": 131783
-    },
-    {
-      "played_at": "2026-07-23T17:12:16.390Z",
-      "name": "BE RIGHT BACK",
-      "artists": [
-        "Glokk40Spaz"
-      ],
-      "album": "Glokk Files",
-      "image": "https://i.scdn.co/image/ab67616d0000b273efd63eb1ebcac50669974463",
-      "uri": "spotify:track:57cLYltn1gF5Dbp0a6te5p",
-      "duration_ms": 167732
-    },
-    {
-      "played_at": "2026-07-23T17:15:20.800Z",
-      "name": "Home Alone",
-      "artists": [
-        "Glokk40Spaz"
-      ],
-      "album": "Dont Get Took Off",
-      "image": "https://i.scdn.co/image/ab67616d0000b27378147e7064a7bccb0fa1b4c5",
-      "uri": "spotify:track:5cQU9P6Ak8rJ9Cwy3gHd1k",
-      "duration_ms": 183954
-    },
-    {
-      "played_at": "2026-07-23T17:18:01.249Z",
-      "name": "MBM",
-      "artists": [
-        "Glokk40Spaz",
-        "2wo2imes",
-        "BabySolid"
-      ],
-      "album": "2wo Glokks",
-      "image": "https://i.scdn.co/image/ab67616d0000b2734f75a222ba786250f11a77cf",
-      "uri": "spotify:track:03eMSlEVSvMo0HSN9z7Z6L",
-      "duration_ms": 160000
-    },
-    {
-      "played_at": "2026-07-23T17:19:38.775Z",
-      "name": "Lethal",
-      "artists": [
-        "Glokk40Spaz",
-        "Kickdoorvelly"
-      ],
-      "album": "Glokk Files",
-      "image": "https://i.scdn.co/image/ab67616d0000b273efd63eb1ebcac50669974463",
-      "uri": "spotify:track:5UIZoh8VhfsqJrHPBaiI0c",
-      "duration_ms": 97071
-    },
-    {
-      "played_at": "2026-07-23T17:22:09.745Z",
-      "name": "Definition",
-      "artists": [
-        "Glokk40Spaz",
-        "2wo2imes"
-      ],
-      "album": "2wo Glokks",
-      "image": "https://i.scdn.co/image/ab67616d0000b2734f75a222ba786250f11a77cf",
-      "uri": "spotify:track:4JPscQ11vR7gc330dZg13Z",
-      "duration_ms": 150491
-    },
-    {
-      "played_at": "2026-07-23T17:24:40.848Z",
-      "name": "5O5",
-      "artists": [
-        "Glokk40Spaz"
-      ],
-      "album": "Da Real Oso",
-      "image": "https://i.scdn.co/image/ab67616d0000b2730e5163a7a6bbb9b6c6f10f7e",
-      "uri": "spotify:track:5N7l9Q46XqZzLFWNI3BS8Z",
-      "duration_ms": 150491
-    },
-    {
-      "played_at": "2026-07-23T17:27:51.973Z",
-      "name": "Egyptian Codes",
-      "artists": [
-        "DotComNirvan",
-        "Glokk40Spaz"
-      ],
-      "album": "Egyptian Codes",
-      "image": "https://i.scdn.co/image/ab67616d0000b273cea501567a97fe4c317dcc0b",
-      "uri": "spotify:track:5hAlK7tHdxTzMBPtgjVFbi",
-      "duration_ms": 150000
-    },
-    {
-      "played_at": "2026-07-23T17:31:07.401Z",
-      "name": "Im Inna Band",
-      "artists": [
-        "Glokk40Spaz"
-      ],
-      "album": "Im Inna Band",
-      "image": "https://i.scdn.co/image/ab67616d0000b273b6c6257128d3d725251123f8",
-      "uri": "spotify:track:2PcpuFNfGm5aM0xtDBW7u6",
-      "duration_ms": 194951
-    },
-    {
-      "played_at": "2026-07-23T17:33:59.708Z",
-      "name": "Pet",
-      "artists": [
-        "xaviersobased"
-      ],
-      "album": "Pet",
-      "image": "https://i.scdn.co/image/ab67616d0000b2733a2f4f20bc988ec4d130beb4",
-      "uri": "spotify:track:2SGWuJ7lQGhLCsTdK7Ur2I",
-      "duration_ms": 66618
-    },
-    {
-      "played_at": "2026-07-23T17:35:41.473Z",
-      "name": "how i feel 2",
-      "artists": [
-        "xaviersobased",
-        "kashpaint"
-      ],
-      "album": "rly hoping life goes well rn",
-      "image": "https://i.scdn.co/image/ab67616d0000b2738babf732f5b307587d4f7f7b",
-      "uri": "spotify:track:18j0zoBKuN3sur7dStY4jH",
-      "duration_ms": 101302
-    },
-    {
-      "played_at": "2026-07-23T17:37:34.586Z",
-      "name": "BreakItDown",
-      "artists": [
-        "xaviersobased"
-      ],
-      "album": "Keep it goin xav",
-      "image": "https://i.scdn.co/image/ab67616d0000b273beb7e537258a5ad2acd19d30",
-      "uri": "spotify:track:3iOnWgjF3P99mplw0zCXDP",
-      "duration_ms": 91624
-    },
-    {
-      "played_at": "2026-07-23T17:43:30.210Z",
-      "name": "enough",
-      "artists": [
-        "xaviersobased"
-      ],
-      "album": "install",
-      "image": "https://i.scdn.co/image/ab67616d0000b273f992ead5ae4ab2f9e71721b5",
-      "uri": "spotify:track:7k6MsH4CADcOf3wlRV3Fn4",
-      "duration_ms": 127895
-    },
     {
       "played_at": "2026-07-23T17:46:14.698Z",
       "name": "jaded",
@@ -22701,6 +22507,198 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2734ba2466aa6c47a2a87afd079",
       "uri": "spotify:track:0qzuXwxORXTwSsBU2aJGj5",
       "duration_ms": 243206
+    },
+    {
+      "played_at": "2026-12-30T19:45:01.161Z",
+      "name": "Anglo Saxon (feat. Blanco)",
+      "artists": [
+        "Loski",
+        "Blanco"
+      ],
+      "album": "Music, Trial & Trauma: A Drill Story",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730361444b2a7b06049b55e425",
+      "uri": "spotify:track:6zUfYZTjhcpI6OLnbTHHus",
+      "duration_ms": 250173
+    },
+    {
+      "played_at": "2026-12-31T17:32:41.047Z",
+      "name": "2 Phones",
+      "artists": [
+        "Zukovstheworld",
+        "fakemink"
+      ],
+      "album": "Mile End",
+      "image": "https://i.scdn.co/image/ab67616d0000b27346ba4acd02801e1831e03dff",
+      "uri": "spotify:track:5QRIK65IhCObl9FvVJZTF3",
+      "duration_ms": 147623
+    },
+    {
+      "played_at": "2026-12-31T17:34:23.350Z",
+      "name": "F.U.N",
+      "artists": [
+        "Destroy Lonely"
+      ],
+      "album": "</3",
+      "image": "https://i.scdn.co/image/ab67616d0000b2734b77664261013146b3a42ce7",
+      "uri": "spotify:track:0CVlyzDVzJFAYcdrVC0K1T",
+      "duration_ms": 101825
+    },
+    {
+      "played_at": "2026-12-31T17:36:08.502Z",
+      "name": "Special",
+      "artists": [
+        "xaviersobased"
+      ],
+      "album": "Keep it goin xav",
+      "image": "https://i.scdn.co/image/ab67616d0000b273beb7e537258a5ad2acd19d30",
+      "uri": "spotify:track:0OmWHmUFbHC2xHNNsSHHKN",
+      "duration_ms": 104650
+    },
+    {
+      "played_at": "2026-12-31T17:37:54.547Z",
+      "name": "so based",
+      "artists": [
+        "xaviersobased"
+      ],
+      "album": "install",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f992ead5ae4ab2f9e71721b5",
+      "uri": "spotify:track:5TiyljwKu8Dmcmy5t5sHNr",
+      "duration_ms": 105535
+    },
+    {
+      "played_at": "2026-12-31T17:44:16.892Z",
+      "name": "Define",
+      "artists": [
+        "Dom Dolla",
+        "Go Freek"
+      ],
+      "album": "Define",
+      "image": "https://i.scdn.co/image/ab67616d0000b273fda751b535b40b6f1066e480",
+      "uri": "spotify:track:3B1Je3rlEac3p4ikYW13zw",
+      "duration_ms": 232129
+    },
+    {
+      "played_at": "2026-12-31T17:52:22.264Z",
+      "name": "All I Need",
+      "artists": [
+        "Clams Casino"
+      ],
+      "album": "Instrumentals",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a9569e0c6c126c908d8bf1bd",
+      "uri": "spotify:track:0FLFE8mxBn1yWAX8s2L8ru",
+      "duration_ms": 224417
+    },
+    {
+      "played_at": "2026-12-31T18:00:13.263Z",
+      "name": "Yaar Naa Miley (From \"Kick\")",
+      "artists": [
+        "Yo Yo Honey Singh",
+        "Jasmine Sandlas"
+      ],
+      "album": "Yo Yo Honey Singh Is Back",
+      "image": "https://i.scdn.co/image/ab67616d0000b2734ba2466aa6c47a2a87afd079",
+      "uri": "spotify:track:0qzuXwxORXTwSsBU2aJGj5",
+      "duration_ms": 243206
+    },
+    {
+      "played_at": "2026-12-31T18:03:47.662Z",
+      "name": "Baby Doll",
+      "artists": [
+        "Meet Bros Anjjan",
+        "Kanika Kapoor"
+      ],
+      "album": "Ragini Mms 2",
+      "image": "https://i.scdn.co/image/ab67616d0000b27387b32c2a464cd54ec95d301e",
+      "uri": "spotify:track:5c3mUtkS8FvumKaVkcpB0H",
+      "duration_ms": 213887
+    },
+    {
+      "played_at": "2026-12-31T18:17:16.531Z",
+      "name": "Breathe (In the Air)",
+      "artists": [
+        "Pink Floyd"
+      ],
+      "album": "The Dark Side of the Moon",
+      "image": "https://i.scdn.co/image/ab67616d0000b273db216ca805faf5fe35df4ee6",
+      "uri": "spotify:track:2ctvdKmETyOzPb2GiJJT53",
+      "duration_ms": 169560
+    },
+    {
+      "played_at": "2026-12-31T18:21:27.598Z",
+      "name": "Everlong",
+      "artists": [
+        "Foo Fighters"
+      ],
+      "album": "The Colour And The Shape",
+      "image": "https://i.scdn.co/image/ab67616d0000b2734bc9bcdbdc9ac34e37d8b6bb",
+      "uri": "spotify:track:5UWwZ5lm5PKu6eKsHAGxOk",
+      "duration_ms": 250546
+    },
+    {
+      "played_at": "2026-12-31T18:43:30.747Z",
+      "name": "American",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Paradise",
+      "image": "https://i.scdn.co/image/ab67616d0000b2734123029b8c0648e8f1fad18a",
+      "uri": "spotify:track:0Tem3UhyVIYeKDUcSN0E3j",
+      "duration_ms": 248907
+    },
+    {
+      "played_at": "2026-12-31T18:48:56.748Z",
+      "name": "Chemtrails Over The Country Club",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Chemtrails Over The Country Club",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ca929c6e766cb8591a286e0d",
+      "uri": "spotify:track:7bPWdJgx8vek7S5i5yAtvG",
+      "duration_ms": 271176
+    },
+    {
+      "played_at": "2026-12-31T18:58:25.185Z",
+      "name": "you broke me first",
+      "artists": [
+        "Tate McRae"
+      ],
+      "album": "TOO YOUNG TO BE SAD",
+      "image": "https://i.scdn.co/image/ab67616d0000b2737e2764c2192137c81a9e2cab",
+      "uri": "spotify:track:4l0RmWt52FxpVxMNni6i63",
+      "duration_ms": 170234
+    },
+    {
+      "played_at": "2026-12-31T19:01:57.646Z",
+      "name": "Bad Blood",
+      "artists": [
+        "Taylor Swift"
+      ],
+      "album": "1989",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739abdf14e6058bd3903686148",
+      "uri": "spotify:track:273dCMFseLcVsoSWx59IoE",
+      "duration_ms": 211933
+    },
+    {
+      "played_at": "2026-12-31T19:05:18.949Z",
+      "name": "Sorry",
+      "artists": [
+        "Justin Bieber"
+      ],
+      "album": "Purpose (Deluxe)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f46b9d202509a8f7384b90de",
+      "uri": "spotify:track:09CtPGIpYB4BrO8qb1RGsF",
+      "duration_ms": 200786
+    },
+    {
+      "played_at": "2026-12-31T19:06:24.505Z",
+      "name": "Boom Boom Pow",
+      "artists": [
+        "Black Eyed Peas"
+      ],
+      "album": "THE E.N.D. (THE ENERGY NEVER DIES)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273382514f0114ba8f4a16d5db4",
+      "uri": "spotify:track:3opVsyWVYEAFK9bJAG8Opa",
+      "duration_ms": 251440
     }
   ]
 }
